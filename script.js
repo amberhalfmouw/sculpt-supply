@@ -754,7 +754,7 @@
       specs: [
         ["Pedaal", "Split-pedal (koppelbaar tot single pedal)"],
         ["Veren", "4 commerciële veren met snelverstelling"],
-        ["Afwerking", "Oak, Walnut, Pure White, Matte Black of Bordeaux Custom"]
+        ["Afwerking", "Walnut, Natural Oak, Pure White, Matte Black of Bordeaux Custom"]
       ]
     },
     {
@@ -838,10 +838,11 @@
       price: 145,
       unit: "excl. btw",
       image: "assets/apparatus-sitting-box.jpg",
-      summary: "Commerciële Reformer Sitting Box met stevige binnenconstructie, afgeronde randen en geïntegreerde draaglus.",
+      summary: "Commerciële Reformer Sitting Box volledig rondom bekleed met slijtvast vegan leer, afgeronde randen en bijpassende leren draaglus.",
       customNote: "Verkrijgbaar in exact dezelfde leerkleur als jouw Reformers.",
       specs: [
         ["Afmetingen", "70 × 40 × 28 cm (standaard studioformaat)"],
+        ["Buitenzijde", "100% volledig bekleed met antibacterieel vegan leer (rondom)"],
         ["Gewicht", "8,2 kg, stabiel op elke carriage"]
       ]
     },
@@ -1001,19 +1002,14 @@
       product.id === "part-sitting-box" ||
       product.id === "part-jumpboard"
     ) {
-      const bordeauxFirst = product.id === "part-sitting-box" || product.id === "part-jumpboard";
-      const base = [
-        { label: "Natural Oak", hex: "#C9B396" },
+      return [
         { label: "Walnut", hex: "#5C4033" },
+        { label: "Natural Oak", hex: "#C9B396" },
         { label: "Pure White", hex: "#F2F2EF" },
         { label: "Matte Black", hex: "#161616" },
         { label: "Bordeaux Custom", hex: "#5B2029" },
         { label: "Eigen studio-kleur", hex: null, custom: true }
       ];
-      if (bordeauxFirst) {
-        return [base[4], base[0], base[1], base[2], base[3], base[5]];
-      }
-      return base;
     }
     if (product.category === "props") {
       if (product.id === "prop-cork-block") {
