@@ -1117,7 +1117,7 @@
       qty: 8,
       customQtyActive: false,
       model: "classic",
-      finish: "Natural Oak",
+      finish: "Walnut",
       branding: true,
       install: true,
       jumpbox: true,
