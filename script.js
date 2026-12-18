@@ -816,11 +816,11 @@
       sku: "SC-PRT-01",
       category: "onderdelen",
       categoryLabel: "Onderdelen",
-      name: "Commercial Jumpboard",
+      name: "Jumpboard (los)",
       variant: "Kleur-gematcht · Alle SCULPT modellen",
-      price: 165,
+      price: 185,
       unit: "excl. btw",
-      image: "assets/reformer-parts.jpg",
+      image: "assets/apparatus-jumpboard.jpg",
       summary: "Stevig bekleed Jumpboard met hoge dichtheid demping voor cardio- en plyometrische Reformer lessen.",
       customNote: "Passend op alle SCULPT Classic, Aluminum, Tower en Cadillac Reformers.",
       specs: [
@@ -833,11 +833,11 @@
       sku: "SC-PRT-02",
       category: "onderdelen",
       categoryLabel: "Onderdelen",
-      name: "Heavy-Duty Sitting Box",
+      name: "Sitting Box (los)",
       variant: "70 × 40 × 28 cm · Kleur-gematcht",
-      price: 125,
+      price: 145,
       unit: "excl. btw",
-      image: "assets/reformer-parts.jpg",
+      image: "assets/apparatus-sitting-box.jpg",
       summary: "Commerciële Reformer Sitting Box met stevige binnenconstructie, afgeronde randen en geïntegreerde draaglus.",
       customNote: "Verkrijgbaar in exact dezelfde leerkleur als jouw Reformers.",
       specs: [
@@ -948,38 +948,44 @@
         { label: "Walnut", hex: "#5C4033", img: "assets/reformer-walnut.jpg", cfgModel: "classic", cfgFinish: "Walnut" },
         { label: "Pure White", hex: "#F2F2EF", img: "assets/reformer-white.jpg", cfgModel: "classic", cfgFinish: "Pure White" },
         { label: "Matte Black", hex: "#161616", img: "assets/reformer-black.jpg", cfgModel: "classic", cfgFinish: "Matte Black" },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-bordeaux.jpg", cfgModel: "classic", cfgFinish: "Bordeaux Custom" }
+        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-bordeaux.jpg", cfgModel: "classic", cfgFinish: "Bordeaux Custom" },
+        { label: "Eigen studio-kleur", hex: null, custom: true, img: "assets/reformer-bordeaux.jpg", cfgModel: "classic", cfgFinish: "Bordeaux Custom" }
       ];
     }
     if (product.id === "sculpt-aluminum-pro") {
       return [
-        { label: "Brushed Aluminum", hex: "#B8BCC2", img: "assets/reformer-aluminum.jpg", cfgModel: "aluminum", cfgFinish: "Natural Oak" },
-        { label: "Matte Black", hex: "#161616", img: "assets/reformer-black.jpg", cfgModel: "aluminum", cfgFinish: "Matte Black" },
-        { label: "Pure White", hex: "#F2F2EF", img: "assets/reformer-white.jpg", cfgModel: "aluminum", cfgFinish: "Pure White" },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-bordeaux.jpg", cfgModel: "aluminum", cfgFinish: "Bordeaux Custom" }
+        { label: "Brushed Aluminum", hex: "#B8BCC2", cfgModel: "aluminum", cfgFinish: "Natural Oak" },
+        { label: "Matte Black", hex: "#161616", cfgModel: "aluminum", cfgFinish: "Matte Black" },
+        { label: "Pure White", hex: "#F2F2EF", cfgModel: "aluminum", cfgFinish: "Pure White" },
+        { label: "Bordeaux Custom", hex: "#5B2029", cfgModel: "aluminum", cfgFinish: "Bordeaux Custom" },
+        { label: "Eigen studio-kleur", hex: null, custom: true, cfgModel: "aluminum", cfgFinish: "Bordeaux Custom" }
       ];
     }
     if (product.id === "sculpt-folding-reformer") {
       return [
-        { label: "Natural Oak", hex: "#C9B396", img: "assets/reformer-folding.jpg", cfgModel: "folding", cfgFinish: "Natural Oak" },
-        { label: "Pure White", hex: "#F2F2EF", img: "assets/reformer-white.jpg", cfgModel: "folding", cfgFinish: "Pure White" },
-        { label: "Matte Black", hex: "#161616", img: "assets/reformer-black.jpg", cfgModel: "folding", cfgFinish: "Matte Black" },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-bordeaux.jpg", cfgModel: "folding", cfgFinish: "Bordeaux Custom" }
+        { label: "Natural Oak", hex: "#C9B396", cfgModel: "folding", cfgFinish: "Natural Oak" },
+        { label: "Walnut", hex: "#5C4033", cfgModel: "folding", cfgFinish: "Walnut" },
+        { label: "Pure White", hex: "#F2F2EF", cfgModel: "folding", cfgFinish: "Pure White" },
+        { label: "Bordeaux Custom", hex: "#5B2029", cfgModel: "folding", cfgFinish: "Bordeaux Custom" },
+        { label: "Eigen studio-kleur", hex: null, custom: true, cfgModel: "folding", cfgFinish: "Bordeaux Custom" }
       ];
     }
     if (product.id === "sculpt-tower-reformer") {
       return [
         { label: "Matte Black", hex: "#161616", img: "assets/reformer-noir.jpg", cfgModel: "tower", cfgFinish: "Matte Black" },
         { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-tower-bordeaux.jpg", cfgModel: "tower", cfgFinish: "Bordeaux Custom" },
-        { label: "Natural Oak", hex: "#C9B396", img: "assets/reformer-pro.jpg", cfgModel: "tower", cfgFinish: "Natural Oak" },
-        { label: "Walnut", hex: "#5C4033", img: "assets/reformer-walnut.jpg", cfgModel: "tower", cfgFinish: "Walnut" }
+        { label: "Natural Oak", hex: "#C9B396", cfgModel: "tower", cfgFinish: "Natural Oak" },
+        { label: "Walnut", hex: "#5C4033", cfgModel: "tower", cfgFinish: "Walnut" },
+        { label: "Eigen studio-kleur", hex: null, custom: true, img: "assets/reformer-tower-bordeaux.jpg", cfgModel: "tower", cfgFinish: "Bordeaux Custom" }
       ];
     }
     if (product.id === "sculpt-combo-cadillac") {
       return [
-        { label: "Walnut", hex: "#5C4033", img: "assets/reformer-cadillac.jpg", cfgModel: "cadillac", cfgFinish: "Walnut" },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-tower-bordeaux.jpg", cfgModel: "cadillac", cfgFinish: "Bordeaux Custom" },
-        { label: "Matte Black", hex: "#161616", img: "assets/reformer-noir.jpg", cfgModel: "cadillac", cfgFinish: "Matte Black" }
+        { label: "Walnut", hex: "#5C4033", cfgModel: "cadillac", cfgFinish: "Walnut" },
+        { label: "Natural Oak", hex: "#C9B396", cfgModel: "cadillac", cfgFinish: "Natural Oak" },
+        { label: "Matte Black", hex: "#161616", cfgModel: "cadillac", cfgFinish: "Matte Black" },
+        { label: "Bordeaux Custom", hex: "#5B2029", cfgModel: "cadillac", cfgFinish: "Bordeaux Custom" },
+        { label: "Eigen studio-kleur", hex: null, custom: true, cfgModel: "cadillac", cfgFinish: "Bordeaux Custom" }
       ];
     }
     if (product.category === "megaformers") {
@@ -988,6 +994,26 @@
         { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/megaformers/mega-bordeaux.jpg", cfgModel: "megaformer", cfgFinish: "Bordeaux Custom" },
         { label: "Eigen studio-kleur", hex: null, custom: true, img: "assets/megaformers/mega-bordeaux.jpg", cfgModel: "megaformer", cfgFinish: "Bordeaux Custom" }
       ];
+    }
+    if (
+      product.id === "sculpt-pilates-chair" ||
+      product.id === "sculpt-ladder-barrel" ||
+      product.id === "part-sitting-box" ||
+      product.id === "part-jumpboard"
+    ) {
+      const bordeauxFirst = product.id === "part-sitting-box" || product.id === "part-jumpboard";
+      const base = [
+        { label: "Natural Oak", hex: "#C9B396" },
+        { label: "Walnut", hex: "#5C4033" },
+        { label: "Pure White", hex: "#F2F2EF" },
+        { label: "Matte Black", hex: "#161616" },
+        { label: "Bordeaux Custom", hex: "#5B2029" },
+        { label: "Eigen studio-kleur", hex: null, custom: true }
+      ];
+      if (bordeauxFirst) {
+        return [base[4], base[0], base[1], base[2], base[3], base[5]];
+      }
+      return base;
     }
     if (product.category === "props") {
       if (product.id === "prop-cork-block") {
@@ -1017,31 +1043,71 @@
   }
 
   function getConfigPreviewImage(modelKey, finish) {
-    if (finish === "Bordeaux Custom") {
-      if (modelKey === "megaformer") return "assets/megaformers/mega-bordeaux.jpg";
-      if (modelKey === "tower" || modelKey === "cadillac") return "assets/reformer-tower-bordeaux.jpg";
-      return "assets/reformer-bordeaux.jpg";
+    if (modelKey === "classic") {
+      if (finish === "Walnut") return "assets/reformer-walnut.jpg";
+      if (finish === "Pure White") return "assets/reformer-white.jpg";
+      if (finish === "Matte Black") return "assets/reformer-black.jpg";
+      if (finish === "Bordeaux Custom") return "assets/reformer-bordeaux.jpg";
+      return "assets/reformer-pro.jpg";
     }
-    if (finish === "Pure White") {
-      return "assets/reformer-white.jpg";
+    if (modelKey === "tower") {
+      if (finish === "Bordeaux Custom") return "assets/reformer-tower-bordeaux.jpg";
+      return "assets/reformer-noir.jpg";
     }
-    if (finish === "Matte Black") {
-      if (modelKey === "megaformer") return "assets/megaformers/mega-s3.jpg";
-      if (modelKey === "tower") return "assets/reformer-noir.jpg";
-      return "assets/reformer-black.jpg";
-    }
-    if (finish === "Walnut") {
-      if (modelKey === "cadillac") return "assets/reformer-cadillac.jpg";
-      return "assets/reformer-walnut.jpg";
+    if (modelKey === "megaformer") {
+      if (finish === "Bordeaux Custom") return "assets/megaformers/mega-bordeaux.jpg";
+      return (CONFIG_MODELS.megaformer && CONFIG_MODELS.megaformer.image) || "assets/megaformers/mega-s3.jpg";
     }
     const m = CONFIG_MODELS[modelKey] || CONFIG_MODELS.classic;
     return m.image;
   }
 
+  const STUDIO_COLOR_KEY = "sculpt_studio_color";
+
+  function syncApparatusStudioColor(colorLabel) {
+    if (!colorLabel) return;
+    const syncCards = document.querySelectorAll("[data-sync-studio-color]");
+    syncCards.forEach((card) => {
+      const swatches = Array.from(card.querySelectorAll("[data-swatch-btn]"));
+      const matchBtn =
+        swatches.find((b) => (b.getAttribute("data-swatch-label") || "") === colorLabel) ||
+        swatches.find((b) => b.classList.contains("swatch-btn-custom")) ||
+        null;
+
+      if (matchBtn) {
+        swatches.forEach((b) => {
+          const active = b === matchBtn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
+      }
+
+      card.setAttribute("data-selected-color", colorLabel);
+      const finishNameEl = card.querySelector(".card-finish-name");
+      if (finishNameEl) finishNameEl.textContent = colorLabel;
+
+      const chip = card.querySelector(".studio-match-chip");
+      const chipColor = card.querySelector(".studio-match-color");
+      if (chip && chipColor) {
+        chipColor.textContent = `${colorLabel} · Alle kleuren mogelijk`;
+        chip.hidden = false;
+      }
+    });
+  }
+
+  function saveStudioColor(colorLabel) {
+    if (!colorLabel) return;
+    try {
+      window.localStorage.setItem(STUDIO_COLOR_KEY, colorLabel);
+    } catch (_) {}
+    syncApparatusStudioColor(colorLabel);
+  }
+
   function getSpaceAdvice(qty) {
-    const minSqm = Math.max(15, Math.round(qty * 7.8));
-    const maxSqm = Math.max(22, Math.round(qty * 9.8));
-    return `Aanbevolen ruimte: circa ${minSqm} tot ${maxSqm} m² voor ${qty} ${qty === 1 ? "machine" : "machines"}.`;
+    const n = Math.max(1, Number(qty) || 1);
+    const minM2 = Math.max(18, Math.round(n * 7.5));
+    const idealM2 = Math.max(24, Math.round(n * 9.5));
+    return `Richtlijn ruimte: circa ${minM2} tot ${idealM2} m² inclusief looppaden, entree en instructeurruimte.`;
   }
 
   const state = {
@@ -1399,7 +1465,7 @@
       const swatches = getProductSwatches(p);
       const defaultColor = swatches.length ? swatches[0].label : "";
       const isProp = p.category === "props";
-      const isStudioCutout = isProp || p.category === "reformers" || p.category === "megaformers";
+      const isStudioCutout = isProp || p.category === "reformers" || p.category === "megaformers" || p.id === "sculpt-pilates-chair" || p.id === "sculpt-ladder-barrel" || p.id === "part-sitting-box" || p.id === "part-jumpboard";
       return `
       <article class="visual-card${isProp ? " is-prop-card" : ""}" data-product-id="${p.id}" data-selected-color="${defaultColor}" data-selected-img="${p.image}">
         <button type="button" class="visual-card-media${isStudioCutout ? " is-studio-cutout" : ""}" data-spec-id="${p.id}" aria-label="Specificaties ${p.name}">
@@ -1417,7 +1483,7 @@
             </div>
             <p class="prop-color-label">
               <strong class="card-finish-name">${defaultColor}</strong>
-              ${isProp ? `<span> · alle kleuren mogelijk</span>` : ""}
+              <span> · alle kleuren mogelijk</span>
             </p>
           </div>
           ` : `<p class="prop-card-variant">${p.variant}</p>`}
@@ -1747,6 +1813,7 @@
         f.classList.toggle("is-active", active);
         f.setAttribute("aria-checked", String(active));
       });
+      saveStudioColor(state.cfg.finish);
       renderConfigurator();
     });
   });
@@ -1798,6 +1865,80 @@
       return;
     }
 
+    const megaPill = e.target.closest("[data-mega-model-pill]");
+    if (megaPill) {
+      const card = megaPill.closest("[data-mega-card]");
+      if (card) {
+        const modelId = megaPill.getAttribute("data-model-id") || "sculpt-mega-s3";
+        const modelName = megaPill.getAttribute("data-model-name") || "SCULPT Megaformer S3";
+        const modelSub = megaPill.getAttribute("data-model-sub") || "";
+        const modelPrice = Number(megaPill.getAttribute("data-model-price") || 4590);
+        const modelRent = Number(megaPill.getAttribute("data-model-rent") || 165);
+        const modelImg = megaPill.getAttribute("data-model-img") || "assets/megaformers/mega-s3.jpg";
+
+        card.querySelectorAll("[data-mega-model-pill]").forEach((p) => {
+          const active = p === megaPill;
+          p.classList.toggle("is-active", active);
+          p.setAttribute("aria-pressed", String(active));
+        });
+
+        card.setAttribute("data-card-product", modelId);
+        card.setAttribute("data-mega-model-img", modelImg);
+        card.setAttribute("data-selected-img", modelImg);
+        card.setAttribute("data-selected-color", "Matte Black");
+
+        const titleEl = card.querySelector(".card-title");
+        if (titleEl) titleEl.textContent = modelName;
+        const subEl = card.querySelector(".mega-model-sub");
+        if (subEl) subEl.textContent = modelSub;
+        const priceEl = card.querySelector(".mega-price-val");
+        if (priceEl) priceEl.textContent = formatEUR(modelPrice);
+        const rentEl = card.querySelector(".mega-rent-val");
+        if (rentEl) rentEl.textContent = `· ${formatEUR(modelRent)}/mnd huur`;
+
+        const imgEl = card.querySelector(".card-main-img");
+        if (imgEl && imgEl.getAttribute("src") !== modelImg) {
+          imgEl.classList.add("is-swapping");
+          imgEl.src = modelImg;
+          imgEl.alt = `${modelName} in Matte Black`;
+          window.setTimeout(() => imgEl.classList.remove("is-swapping"), 180);
+        }
+
+        const blackSw = card.querySelector("[data-mega-black-swatch]");
+        if (blackSw) {
+          blackSw.setAttribute("data-swatch-img", modelImg);
+          card.querySelectorAll("[data-swatch-btn]").forEach((b) => {
+            const active = b === blackSw;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-pressed", String(active));
+          });
+        }
+
+        const finishNameEl = card.querySelector(".card-finish-name");
+        if (finishNameEl) finishNameEl.textContent = "Matte Black";
+
+        const mediaBtn = card.querySelector(".visual-card-media[data-spec-id]");
+        if (mediaBtn) {
+          mediaBtn.setAttribute("data-spec-id", modelId);
+          mediaBtn.setAttribute("aria-label", `Specificaties ${modelName}`);
+        }
+        const addBtn = card.querySelector("[data-add-id]");
+        if (addBtn) addBtn.setAttribute("data-add-id", modelId);
+        const specBtn = card.querySelector(".card-actions-compact [data-spec-id]");
+        if (specBtn) specBtn.setAttribute("data-spec-id", modelId);
+        const cfgBtn = card.querySelector("[data-select-config]");
+        if (cfgBtn) cfgBtn.setAttribute("data-select-config", "megaformer|Matte Black");
+
+        if (CONFIG_MODELS.megaformer) {
+          CONFIG_MODELS.megaformer.name = modelName;
+          CONFIG_MODELS.megaformer.unitPrice = modelPrice;
+          CONFIG_MODELS.megaformer.rentPrice = modelRent;
+          CONFIG_MODELS.megaformer.image = modelImg;
+        }
+      }
+      return;
+    }
+
     const cardSw = e.target.closest("[data-swatch-btn]");
     if (cardSw) {
       const card = cardSw.closest(".visual-card");
@@ -1833,6 +1974,17 @@
           const cfgTrigger = card.querySelector("[data-select-config]");
           if (cfgTrigger) {
             cfgTrigger.setAttribute("data-select-config", `${cfgModel}|${cfgFinish}`);
+          }
+        }
+
+        if (card.hasAttribute("data-studio-color-source")) {
+          saveStudioColor(label);
+        } else if (card.hasAttribute("data-sync-studio-color")) {
+          const chip = card.querySelector(".studio-match-chip");
+          if (chip) {
+            let saved = "";
+            try { saved = window.localStorage.getItem(STUDIO_COLOR_KEY) || ""; } catch (_) {}
+            chip.hidden = !saved || saved !== label;
           }
         }
       }
@@ -2042,6 +2194,10 @@
   // Initial Render
   renderConfigurator();
   renderCatalog();
+  try {
+    const savedStudioColor = window.localStorage.getItem(STUDIO_COLOR_KEY);
+    if (savedStudioColor) syncApparatusStudioColor(savedStudioColor);
+  } catch (_) {}
   renderCart();
 
   // --- DIRECT CONTACT FORM ---

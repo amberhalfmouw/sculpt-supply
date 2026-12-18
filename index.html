@@ -26,11 +26,11 @@
       </a>
 
       <nav class="main-nav" aria-label="Hoofdnavigatie">
-        <a href="#reformers">Reformers</a>
+        <a href="#reformers">Machines</a>
+        <a href="#apparatus">Apparatus</a>
         <a href="#branding">Studio Branding</a>
         <a href="#configurator">Configurator</a>
         <a href="#props">Props</a>
-        <a href="#werkwijze">A tot Z</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -49,7 +49,8 @@
 
     <!-- Mobile Nav -->
     <div class="mobile-nav" id="mobile-nav" hidden>
-      <a href="#reformers" class="mobile-nav-link">Reformers &amp; Megaformer</a>
+      <a href="#reformers" class="mobile-nav-link">Machines (Reformers &amp; Megaformer)</a>
+      <a href="#apparatus" class="mobile-nav-link">Apparatus &amp; Uitbreidingen</a>
       <a href="#branding" class="mobile-nav-link">Full Studio Branding</a>
       <a href="#configurator" class="mobile-nav-link">Stel je studio samen</a>
       <a href="#props" class="mobile-nav-link">Studio Props (28 items)</a>
@@ -94,7 +95,7 @@
               <img src="assets/megaformers/mega-s3.jpg" alt="SCULPT Megaformer Collectie">
             </div>
             <div class="category-tile-foot">
-              <strong>Megaformers</strong>
+              <strong>Megaformer</strong>
               <span>6 modellen &rarr;</span>
             </div>
           </a>
@@ -122,18 +123,18 @@
       </div>
     </section>
 
-    <!-- 3. REFORMERS & MEGAFORMER SHOWCASE (DIRECTLY VISUAL, NO INTRO PARAGRAPH) -->
-        <section class="section" id="reformers">
+    <!-- 3. MACHINES SHOWCASE (ONE CLEAN CARD PER MACHINE TYPE, PIXEL-LOCKED ANGLES) -->
+    <section class="section" id="reformers">
       <div class="container">
         <div class="section-head-compact">
-          <h2 class="section-title">Reformers</h2>
+          <h2 class="section-title">Machines</h2>
           <span class="mode-badge-pill">Kopen of huren mogelijk</span>
         </div>
 
         <div class="reformer-grid">
-          <!-- 1: Classic Oak -->
-          <article class="visual-card" data-card-product="sculpt-classic-reformer" data-selected-color="Natural Oak" data-selected-img="assets/reformer-pro.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-classic-reformer" aria-label="Specificaties SCULPT Classic Oak">
+          <!-- 1: SCULPT Classic Reformer (All 5 pixel-locked colorways from identical angle) -->
+          <article class="visual-card" data-card-product="sculpt-classic-reformer" data-studio-color-source="true" data-selected-color="Natural Oak" data-selected-img="assets/reformer-pro.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-classic-reformer" aria-label="Specificaties SCULPT Classic Reformer">
               <img src="assets/reformer-pro.jpg" alt="SCULPT Classic Reformer in Natural Oak" class="card-main-img">
               <span class="card-tag">BESTSELLER</span>
               <span class="card-rent-pill">Kopen of huren</span>
@@ -147,9 +148,11 @@
                   <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White" data-swatch-img="assets/reformer-white.jpg" data-config-model="classic" data-config-finish="Pure White"></button>
                   <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/reformer-black.jpg" data-config-model="classic" data-config-finish="Matte Black"></button>
                   <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/reformer-bordeaux.jpg" data-config-model="classic" data-config-finish="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/reformer-bordeaux.jpg" data-config-model="classic" data-config-finish="Bordeaux Custom"></button>
                 </div>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Natural Oak</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
+              <p class="card-sub">Massief hout &amp; commercieel railsysteem</p>
+              <p class="card-selected-finish">Kleur: <strong class="card-finish-name">Natural Oak</strong> · Alle kleuren mogelijk</p>
               <p class="card-price"><strong>€2.690</strong> <span>excl. btw</span> <em class="rent-inline">· €99/mnd huur</em></p>
               <div class="card-actions-compact">
                 <button type="button" class="btn btn-dark btn-xs" data-select-config="classic|Natural Oak">Configureer</button>
@@ -159,92 +162,45 @@
             </div>
           </article>
 
-          <!-- 2: Classic Walnut -->
-          <article class="visual-card" data-card-product="sculpt-classic-reformer" data-selected-color="Walnut" data-selected-img="assets/reformer-walnut.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-classic-reformer" aria-label="Specificaties SCULPT Classic Walnut">
-              <img src="assets/reformer-walnut.jpg" alt="SCULPT Classic Reformer in Walnut" class="card-main-img">
-              <span class="card-tag">WALNUT</span>
+          <!-- 2: SCULPT Megaformer (Unified card with 6 interactive model pills + color swatches) -->
+          <article class="visual-card visual-card-featured" id="megaformers" data-card-product="sculpt-mega-s3" data-mega-card="true" data-studio-color-source="true" data-selected-color="Matte Black" data-selected-img="assets/megaformers/mega-s3.jpg" data-mega-model-img="assets/megaformers/mega-s3.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-mega-s3" aria-label="Specificaties SCULPT Megaformer S3">
+              <img src="assets/megaformers/mega-s3.jpg" alt="SCULPT Megaformer S3 in Matte Black" class="card-main-img">
+              <span class="card-tag card-tag-bordeaux">6 MODELLEN</span>
               <span class="card-rent-pill">Kopen of huren</span>
             </button>
             <div class="visual-card-body">
               <div class="card-top-row">
-                <h3 class="card-title">SCULPT Classic Walnut</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Classic Walnut">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="true" data-swatch-btn data-swatch-label="Walnut" data-swatch-img="assets/reformer-walnut.jpg" data-config-model="classic" data-config-finish="Walnut"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="false" data-swatch-btn data-swatch-label="Natural Oak" data-swatch-img="assets/reformer-pro.jpg" data-config-model="classic" data-config-finish="Natural Oak"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White" data-swatch-img="assets/reformer-white.jpg" data-config-model="classic" data-config-finish="Pure White"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/reformer-black.jpg" data-config-model="classic" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/reformer-bordeaux.jpg" data-config-model="classic" data-config-finish="Bordeaux Custom"></button>
+                <h3 class="card-title">SCULPT Megaformer S3</h3>
+                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Megaformer">
+                  <button type="button" class="swatch-btn is-active" style="--sw:#181818" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-mega-black-swatch="true" data-swatch-label="Matte Black" data-swatch-img="assets/megaformers/mega-s3.jpg" data-config-model="megaformer" data-config-finish="Matte Black"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
                 </div>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Walnut</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€2.890</strong> <span>excl. btw</span> <em class="rent-inline">· €109/mnd huur</em></p>
+              <div class="mega-model-pills" role="group" aria-label="Kies Megaformer model">
+                <button type="button" class="mega-model-pill is-active" aria-pressed="true" data-mega-model-pill data-model-id="sculpt-mega-s3" data-model-name="SCULPT Megaformer S3" data-model-sub="Curved handlebars · High-intensity studio" data-model-price="4590" data-model-rent="165" data-model-img="assets/megaformers/mega-s3.jpg">S3</button>
+                <button type="button" class="mega-model-pill" aria-pressed="false" data-mega-model-pill data-model-id="sculpt-mega-s5" data-model-name="SCULPT Megaformer S5" data-model-sub="Full-length studio track · Breed platform" data-model-price="4490" data-model-rent="159" data-model-img="assets/megaformers/mega-s5.jpg">S5</button>
+                <button type="button" class="mega-model-pill" aria-pressed="false" data-mega-model-pill data-model-id="sculpt-mega-s5b" data-model-name="SCULPT Megaformer S5B" data-model-sub="Heavy-duty pro frame · Front &amp; rear bars" data-model-price="4690" data-model-rent="169" data-model-img="assets/megaformers/mega-s5b.jpg">S5B</button>
+                <button type="button" class="mega-model-pill" aria-pressed="false" data-mega-model-pill data-model-id="sculpt-mega-pro" data-model-name="SCULPT Mega Pro" data-model-sub="Dual wide platforms · Extra stabiliteit" data-model-price="4390" data-model-rent="155" data-model-img="assets/megaformers/mega-pro.jpg">Pro</button>
+                <button type="button" class="mega-model-pill" aria-pressed="false" data-mega-model-pill data-model-id="sculpt-mega-mini-pro" data-model-name="SCULPT Mega Mini Pro" data-model-sub="Compact formaat · Dubbele handlebars" data-model-price="3690" data-model-rent="135" data-model-img="assets/megaformers/mega-mini-pro.jpg">Mini Pro</button>
+                <button type="button" class="mega-model-pill" aria-pressed="false" data-mega-model-pill data-model-id="sculpt-mega-mini" data-model-name="SCULPT Mega Mini" data-model-sub="Ruimtebesparend · Boutique studioformaat" data-model-price="3190" data-model-rent="119" data-model-img="assets/megaformers/mega-mini.jpg">Mini</button>
+              </div>
+              <p class="card-sub mega-model-sub">Curved handlebars · High-intensity studio</p>
+              <p class="card-selected-finish">Kleur: <strong class="card-finish-name">Matte Black</strong> · Alle kleuren mogelijk</p>
+              <p class="card-price"><strong class="mega-price-val">€4.590</strong> <span>excl. btw</span> <em class="rent-inline mega-rent-val">· €165/mnd huur</em></p>
               <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="classic|Walnut">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-classic-reformer">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-classic-reformer">Specs</button>
+                <button type="button" class="btn btn-dark btn-xs" data-select-config="megaformer|Matte Black">Configureer</button>
+                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-mega-s3">+ Lijst</button>
+                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-mega-s3">Specs</button>
               </div>
             </div>
           </article>
 
-          <!-- 3: Aluminum Pro -->
-          <article class="visual-card" data-card-product="sculpt-aluminum-pro" data-selected-color="Brushed Aluminum" data-selected-img="assets/reformer-aluminum.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-aluminum-pro" aria-label="Specificaties SCULPT Aluminum Pro">
-              <img src="assets/reformer-aluminum.jpg" alt="SCULPT Aluminum Pro Reformer" class="card-main-img">
-              <span class="card-tag">COMMERCIAL</span>
-              <span class="card-rent-pill">Kopen of huren</span>
-            </button>
-            <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Aluminum Pro</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Aluminum Pro">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#B8BCC2" title="Brushed Aluminum" aria-label="Brushed Aluminum" aria-pressed="true" data-swatch-btn data-swatch-label="Brushed Aluminum" data-swatch-img="assets/reformer-aluminum.jpg" data-config-model="aluminum" data-config-finish="Natural Oak"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/reformer-black.jpg" data-config-model="aluminum" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White" data-swatch-img="assets/reformer-white.jpg" data-config-model="aluminum" data-config-finish="Pure White"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/reformer-bordeaux.jpg" data-config-model="aluminum" data-config-finish="Bordeaux Custom"></button>
-                </div>
-              </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Brushed Aluminum</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€2.950</strong> <span>excl. btw</span> <em class="rent-inline">· €109/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="aluminum|Matte Black">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-aluminum-pro">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-aluminum-pro">Specs</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 4: Folding Studio -->
-          <article class="visual-card" data-card-product="sculpt-folding-reformer" data-selected-color="Natural Oak" data-selected-img="assets/reformer-folding.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-folding-reformer" aria-label="Specificaties SCULPT Folding Studio">
-              <img src="assets/reformer-folding.jpg" alt="SCULPT Folding Studio Reformer" class="card-main-img">
-              <span class="card-tag">COMPACT</span>
-              <span class="card-rent-pill">Kopen of huren</span>
-            </button>
-            <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Folding Studio</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Folding Studio">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="true" data-swatch-btn data-swatch-label="Natural Oak" data-swatch-img="assets/reformer-folding.jpg" data-config-model="folding" data-config-finish="Natural Oak"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White" data-swatch-img="assets/reformer-white.jpg" data-config-model="folding" data-config-finish="Pure White"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/reformer-black.jpg" data-config-model="folding" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/reformer-bordeaux.jpg" data-config-model="folding" data-config-finish="Bordeaux Custom"></button>
-                </div>
-              </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Natural Oak</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€2.190</strong> <span>excl. btw</span> <em class="rent-inline">· €89/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="folding|Natural Oak">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-folding-reformer">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-folding-reformer">Specs</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 5: Tower Reformer -->
-          <article class="visual-card" data-card-product="sculpt-tower-reformer" data-selected-color="Matte Black" data-selected-img="assets/reformer-noir.jpg">
+          <!-- 3: SCULPT Tower Reformer (Pixel-locked Matte Black & Bordeaux Tower) -->
+          <article class="visual-card" data-card-product="sculpt-tower-reformer" data-studio-color-source="true" data-selected-color="Matte Black" data-selected-img="assets/reformer-noir.jpg">
             <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-tower-reformer" aria-label="Specificaties SCULPT Tower Reformer">
-              <img src="assets/reformer-noir.jpg" alt="SCULPT Tower Reformer" class="card-main-img">
+              <img src="assets/reformer-noir.jpg" alt="SCULPT Tower Reformer in Matte Black" class="card-main-img">
               <span class="card-tag">TOWER</span>
               <span class="card-rent-pill">Kopen of huren</span>
             </button>
@@ -254,12 +210,14 @@
                 <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Tower Reformer">
                   <button type="button" class="swatch-btn is-active" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/reformer-noir.jpg" data-config-model="tower" data-config-finish="Matte Black"></button>
                   <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/reformer-tower-bordeaux.jpg" data-config-model="tower" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="false" data-swatch-btn data-swatch-label="Natural Oak" data-swatch-img="assets/reformer-pro.jpg" data-config-model="tower" data-config-finish="Natural Oak"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="false" data-swatch-btn data-swatch-label="Walnut" data-swatch-img="assets/reformer-walnut.jpg" data-config-model="tower" data-config-finish="Walnut"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="false" data-swatch-btn data-swatch-label="Natural Oak" data-config-model="tower" data-config-finish="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="false" data-swatch-btn data-swatch-label="Walnut" data-config-model="tower" data-config-finish="Walnut"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/reformer-tower-bordeaux.jpg" data-config-model="tower" data-config-finish="Bordeaux Custom"></button>
                 </div>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Matte Black</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€3.950</strong> <span>excl. btw</span> <em class="rent-inline">· €139/mnd huur</em></p>
+              <p class="card-sub">Reformer + RVS Half-Cadillac Tower</p>
+              <p class="card-selected-finish">Kleur: <strong class="card-finish-name">Matte Black</strong> · Alle kleuren mogelijk</p>
+              <p class="card-price"><strong>€3.790</strong> <span>excl. btw</span> <em class="rent-inline">· €135/mnd huur</em></p>
               <div class="card-actions-compact">
                 <button type="button" class="btn btn-dark btn-xs" data-select-config="tower|Matte Black">Configureer</button>
                 <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-tower-reformer">+ Lijst</button>
@@ -268,23 +226,26 @@
             </div>
           </article>
 
-          <!-- 6: Combo Cadillac -->
-          <article class="visual-card" data-card-product="sculpt-combo-cadillac" data-selected-color="Walnut" data-selected-img="assets/reformer-cadillac.jpg">
+          <!-- 4: SCULPT Combo Cadillac (Silhouette locked) -->
+          <article class="visual-card" data-card-product="sculpt-combo-cadillac" data-studio-color-source="true" data-selected-color="Walnut" data-selected-img="assets/reformer-cadillac.jpg">
             <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-combo-cadillac" aria-label="Specificaties SCULPT Combo Cadillac">
-              <img src="assets/reformer-cadillac.jpg" alt="SCULPT Combo Cadillac Reformer" class="card-main-img">
-              <span class="card-tag">PRIVATE</span>
+              <img src="assets/reformer-cadillac.jpg" alt="SCULPT Combo Cadillac in Walnut" class="card-main-img">
+              <span class="card-tag">CADILLAC</span>
               <span class="card-rent-pill">Kopen of huren</span>
             </button>
             <div class="visual-card-body">
               <div class="card-top-row">
                 <h3 class="card-title">SCULPT Combo Cadillac</h3>
                 <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Combo Cadillac">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="true" data-swatch-btn data-swatch-label="Walnut" data-swatch-img="assets/reformer-cadillac.jpg" data-config-model="cadillac" data-config-finish="Walnut"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/reformer-tower-bordeaux.jpg" data-config-model="cadillac" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/reformer-noir.jpg" data-config-model="cadillac" data-config-finish="Matte Black"></button>
+                  <button type="button" class="swatch-btn is-active" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="true" data-swatch-btn data-swatch-label="Walnut" data-config-model="cadillac" data-config-finish="Walnut"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="false" data-swatch-btn data-swatch-label="Natural Oak" data-config-model="cadillac" data-config-finish="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black" data-config-model="cadillac" data-config-finish="Matte Black"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-config-model="cadillac" data-config-finish="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-config-model="cadillac" data-config-finish="Bordeaux Custom"></button>
                 </div>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Walnut</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
+              <p class="card-sub">Volledige Reformer + Trapeze Table</p>
+              <p class="card-selected-finish">Kleur: <strong class="card-finish-name">Walnut</strong> · Alle kleuren mogelijk</p>
               <p class="card-price"><strong>€4.850</strong> <span>excl. btw</span> <em class="rent-inline">· €169/mnd huur</em></p>
               <div class="card-actions-compact">
                 <button type="button" class="btn btn-dark btn-xs" data-select-config="cadillac|Walnut">Configureer</button>
@@ -293,173 +254,217 @@
               </div>
             </div>
           </article>
+
+          <!-- 5: SCULPT Aluminum Pro (Silhouette locked) -->
+          <article class="visual-card" data-card-product="sculpt-aluminum-pro" data-studio-color-source="true" data-selected-color="Brushed Aluminum" data-selected-img="assets/reformer-aluminum.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-aluminum-pro" aria-label="Specificaties SCULPT Aluminum Pro">
+              <img src="assets/reformer-aluminum.jpg" alt="SCULPT Aluminum Pro" class="card-main-img">
+              <span class="card-tag">COMMERCIAL PRO</span>
+              <span class="card-rent-pill">Kopen of huren</span>
+            </button>
+            <div class="visual-card-body">
+              <div class="card-top-row">
+                <h3 class="card-title">SCULPT Aluminum Pro</h3>
+                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Aluminum Pro">
+                  <button type="button" class="swatch-btn is-active" style="--sw:#B8BCC2" title="Brushed Aluminum" aria-label="Brushed Aluminum" aria-pressed="true" data-swatch-btn data-swatch-label="Brushed Aluminum" data-config-model="aluminum" data-config-finish="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black" data-config-model="aluminum" data-config-finish="Matte Black"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White" data-config-model="aluminum" data-config-finish="Pure White"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-config-model="aluminum" data-config-finish="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-config-model="aluminum" data-config-finish="Bordeaux Custom"></button>
+                </div>
+              </div>
+              <p class="card-sub">Heavy-duty geanodiseerd aluminium frame</p>
+              <p class="card-selected-finish">Kleur: <strong class="card-finish-name">Brushed Aluminum</strong> · Alle kleuren mogelijk</p>
+              <p class="card-price"><strong>€2.990</strong> <span>excl. btw</span> <em class="rent-inline">· €109/mnd huur</em></p>
+              <div class="card-actions-compact">
+                <button type="button" class="btn btn-dark btn-xs" data-select-config="aluminum|Natural Oak">Configureer</button>
+                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-aluminum-pro">+ Lijst</button>
+                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-aluminum-pro">Specs</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6: SCULPT Folding Studio (Silhouette locked) -->
+          <article class="visual-card" data-card-product="sculpt-folding-reformer" data-studio-color-source="true" data-selected-color="Natural Oak" data-selected-img="assets/reformer-folding.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-folding-reformer" aria-label="Specificaties SCULPT Folding Studio">
+              <img src="assets/reformer-folding.jpg" alt="SCULPT Folding Studio" class="card-main-img">
+              <span class="card-tag">FOLDABLE</span>
+              <span class="card-rent-pill">Kopen of huren</span>
+            </button>
+            <div class="visual-card-body">
+              <div class="card-top-row">
+                <h3 class="card-title">SCULPT Folding Studio</h3>
+                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Folding Studio">
+                  <button type="button" class="swatch-btn is-active" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="true" data-swatch-btn data-swatch-label="Natural Oak" data-config-model="folding" data-config-finish="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="false" data-swatch-btn data-swatch-label="Walnut" data-config-model="folding" data-config-finish="Walnut"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White" data-config-model="folding" data-config-finish="Pure White"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-config-model="folding" data-config-finish="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-config-model="folding" data-config-finish="Bordeaux Custom"></button>
+                </div>
+              </div>
+              <p class="card-sub">Inklapbaar op wielen voor flexibele ruimtes</p>
+              <p class="card-selected-finish">Kleur: <strong class="card-finish-name">Natural Oak</strong> · Alle kleuren mogelijk</p>
+              <p class="card-price"><strong>€2.490</strong> <span>excl. btw</span> <em class="rent-inline">· €89/mnd huur</em></p>
+              <div class="card-actions-compact">
+                <button type="button" class="btn btn-dark btn-xs" data-select-config="folding|Natural Oak">Configureer</button>
+                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-folding-reformer">+ Lijst</button>
+                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-folding-reformer">Specs</button>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-
-    <!-- 3B. MEGAFORMERS COLLECTIE (6 MODELLEN) -->
-    <section class="section section-stone" id="megaformers">
+    <!-- 3B. APPARATUS & UITBREIDINGEN (CHAIR, BARREL, SITTING BOX LOS, JUMPBOARD LOS) -->
+    <section class="section section-stone" id="apparatus">
       <div class="container">
         <div class="section-head-compact">
-          <h2 class="section-title">Megaformers</h2>
-          <span class="mode-badge-pill">6 modellen · Kopen of huren</span>
+          <div>
+            <p class="eyebrow">APPARATUS &amp; ACCESSOIRES</p>
+            <h2 class="section-title">Apparatus &amp; Uitbreidingen</h2>
+          </div>
+          <span class="mode-badge-pill">Kleur-gematcht · Alle kleuren mogelijk</span>
         </div>
 
-        <div class="reformer-grid">
-          <!-- Mega 1: S3 -->
-          <article class="visual-card" data-card-product="sculpt-mega-s3" data-selected-color="Matte Black" data-selected-img="assets/megaformers/mega-s3.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-mega-s3" aria-label="Specificaties SCULPT Megaformer S3">
-              <img src="assets/megaformers/mega-s3.jpg" alt="SCULPT Megaformer S3" class="card-main-img">
-              <span class="card-tag">S3 STUDIO</span>
-              <span class="card-rent-pill">Kopen of huren</span>
+        <div class="apparatus-grid">
+          <!-- 1: Wunda Chair -->
+          <article class="visual-card apparatus-card" data-card-product="sculpt-pilates-chair" data-sync-studio-color="true" data-selected-color="Natural Oak" data-selected-img="assets/apparatus-chair.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-pilates-chair" aria-label="Specificaties Wunda Chair">
+              <img src="assets/apparatus-chair.jpg" alt="Wunda Chair in Natural Oak" class="card-main-img" loading="lazy">
             </button>
             <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Megaformer S3</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Megaformer S3">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#181818" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/megaformers/mega-s3.jpg" data-config-model="megaformer" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
+              <h3 class="card-title">Wunda Chair</h3>
+              <p class="card-price"><strong>€1.190</strong> <span>excl. btw</span></p>
+              <div class="prop-color-block">
+                <div class="swatch-row prop-swatch-row" role="group" aria-label="Kies kleur voor Wunda Chair">
+                  <button type="button" class="swatch-btn is-active" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="true" data-swatch-btn data-swatch-label="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="false" data-swatch-btn data-swatch-label="Walnut"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur"></button>
                 </div>
+                <p class="prop-color-label">
+                  <strong class="card-finish-name">Natural Oak</strong>
+                  <span> · alle kleuren mogelijk</span>
+                </p>
+                <p class="studio-match-chip" hidden>Match met jouw Reformer: <strong class="studio-match-color"></strong></p>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Matte Black</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€4.490</strong> <span>excl. btw</span> <em class="rent-inline">· €159/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="megaformer|Matte Black">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-mega-s3">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-mega-s3">Specs</button>
+              <div class="prop-order-row">
+                <div class="card-qty-stepper" aria-label="Aantal voor Wunda Chair">
+                  <button type="button" class="card-qty-btn" data-card-qty-dec aria-label="Minder">&minus;</button>
+                  <input type="number" class="card-qty-input" value="1" min="1" max="500" inputmode="numeric" aria-label="Aantal">
+                  <button type="button" class="card-qty-btn" data-card-qty-inc aria-label="Meer">+</button>
+                </div>
+                <button type="button" class="btn btn-dark btn-xs card-add-btn" data-add-id="sculpt-pilates-chair">+ Lijst</button>
               </div>
+              <button type="button" class="btn btn-link-subtle btn-xs prop-specs-link" data-spec-id="sculpt-pilates-chair">Specs</button>
             </div>
           </article>
 
-          <!-- Mega 2: S5 -->
-          <article class="visual-card" data-card-product="sculpt-mega-s5" data-selected-color="Matte Black" data-selected-img="assets/megaformers/mega-s5.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-mega-s5" aria-label="Specificaties SCULPT Megaformer S5">
-              <img src="assets/megaformers/mega-s5.jpg" alt="SCULPT Megaformer S5" class="card-main-img">
-              <span class="card-tag">S5 FLAGSHIP</span>
-              <span class="card-rent-pill">Kopen of huren</span>
+          <!-- 2: Ladder Barrel -->
+          <article class="visual-card apparatus-card" data-card-product="sculpt-ladder-barrel" data-sync-studio-color="true" data-selected-color="Natural Oak" data-selected-img="assets/apparatus-barrel.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-ladder-barrel" aria-label="Specificaties Ladder Barrel">
+              <img src="assets/apparatus-barrel.jpg" alt="Ladder Barrel in Natural Oak" class="card-main-img" loading="lazy">
             </button>
             <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Megaformer S5</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Megaformer S5">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#181818" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/megaformers/mega-s5.jpg" data-config-model="megaformer" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
+              <h3 class="card-title">Ladder Barrel</h3>
+              <p class="card-price"><strong>€1.290</strong> <span>excl. btw</span></p>
+              <div class="prop-color-block">
+                <div class="swatch-row prop-swatch-row" role="group" aria-label="Kies kleur voor Ladder Barrel">
+                  <button type="button" class="swatch-btn is-active" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="true" data-swatch-btn data-swatch-label="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="false" data-swatch-btn data-swatch-label="Walnut"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur"></button>
                 </div>
+                <p class="prop-color-label">
+                  <strong class="card-finish-name">Natural Oak</strong>
+                  <span> · alle kleuren mogelijk</span>
+                </p>
+                <p class="studio-match-chip" hidden>Match met jouw Reformer: <strong class="studio-match-color"></strong></p>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Matte Black</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€4.890</strong> <span>excl. btw</span> <em class="rent-inline">· €175/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="megaformer|Matte Black">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-mega-s5">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-mega-s5">Specs</button>
+              <div class="prop-order-row">
+                <div class="card-qty-stepper" aria-label="Aantal voor Ladder Barrel">
+                  <button type="button" class="card-qty-btn" data-card-qty-dec aria-label="Minder">&minus;</button>
+                  <input type="number" class="card-qty-input" value="1" min="1" max="500" inputmode="numeric" aria-label="Aantal">
+                  <button type="button" class="card-qty-btn" data-card-qty-inc aria-label="Meer">+</button>
+                </div>
+                <button type="button" class="btn btn-dark btn-xs card-add-btn" data-add-id="sculpt-ladder-barrel">+ Lijst</button>
               </div>
+              <button type="button" class="btn btn-link-subtle btn-xs prop-specs-link" data-spec-id="sculpt-ladder-barrel">Specs</button>
             </div>
           </article>
 
-          <!-- Mega 3: S5B -->
-          <article class="visual-card" data-card-product="sculpt-mega-s5b" data-selected-color="Matte Black" data-selected-img="assets/megaformers/mega-s5b.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-mega-s5b" aria-label="Specificaties SCULPT Megaformer S5B">
-              <img src="assets/megaformers/mega-s5b.jpg" alt="SCULPT Megaformer S5B" class="card-main-img">
-              <span class="card-tag">S5B SERIES</span>
-              <span class="card-rent-pill">Kopen of huren</span>
+          <!-- 3: Sitting Box (los) -->
+          <article class="visual-card apparatus-card" data-card-product="part-sitting-box" data-sync-studio-color="true" data-selected-color="Bordeaux Custom" data-selected-img="assets/apparatus-sitting-box.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="part-sitting-box" aria-label="Specificaties Sitting Box (los)">
+              <img src="assets/apparatus-sitting-box.jpg" alt="Sitting Box (los) in Diep Bordeaux &amp; Oak" class="card-main-img" loading="lazy">
             </button>
             <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Megaformer S5B</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Megaformer S5B">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#181818" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/megaformers/mega-s5b.jpg" data-config-model="megaformer" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
+              <h3 class="card-title">Sitting Box (los)</h3>
+              <p class="card-price"><strong>€145</strong> <span>excl. btw</span></p>
+              <div class="prop-color-block">
+                <div class="swatch-row prop-swatch-row" role="group" aria-label="Kies kleur voor Sitting Box (los)">
+                  <button type="button" class="swatch-btn" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="false" data-swatch-btn data-swatch-label="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="false" data-swatch-btn data-swatch-label="Walnut"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black"></button>
+                  <button type="button" class="swatch-btn is-active" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="true" data-swatch-btn data-swatch-label="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur"></button>
                 </div>
+                <p class="prop-color-label">
+                  <strong class="card-finish-name">Bordeaux Custom</strong>
+                  <span> · alle kleuren mogelijk</span>
+                </p>
+                <p class="studio-match-chip" hidden>Match met jouw Reformer: <strong class="studio-match-color"></strong></p>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Matte Black</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€4.990</strong> <span>excl. btw</span> <em class="rent-inline">· €179/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="megaformer|Matte Black">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-mega-s5b">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-mega-s5b">Specs</button>
+              <div class="prop-order-row">
+                <div class="card-qty-stepper" aria-label="Aantal voor Sitting Box (los)">
+                  <button type="button" class="card-qty-btn" data-card-qty-dec aria-label="Minder">&minus;</button>
+                  <input type="number" class="card-qty-input" value="1" min="1" max="500" inputmode="numeric" aria-label="Aantal">
+                  <button type="button" class="card-qty-btn" data-card-qty-inc aria-label="Meer">+</button>
+                </div>
+                <button type="button" class="btn btn-dark btn-xs card-add-btn" data-add-id="part-sitting-box">+ Lijst</button>
               </div>
+              <button type="button" class="btn btn-link-subtle btn-xs prop-specs-link" data-spec-id="part-sitting-box">Specs</button>
             </div>
           </article>
 
-          <!-- Mega 4: Mega Pro -->
-          <article class="visual-card" data-card-product="sculpt-mega-pro" data-selected-color="Matte Black" data-selected-img="assets/megaformers/mega-pro.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-mega-pro" aria-label="Specificaties SCULPT Mega Pro">
-              <img src="assets/megaformers/mega-pro.jpg" alt="SCULPT Mega Pro" class="card-main-img">
-              <span class="card-tag">MEGA PRO</span>
-              <span class="card-rent-pill">Kopen of huren</span>
+          <!-- 4: Jumpboard (los) -->
+          <article class="visual-card apparatus-card" data-card-product="part-jumpboard" data-sync-studio-color="true" data-selected-color="Bordeaux Custom" data-selected-img="assets/apparatus-jumpboard.jpg">
+            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="part-jumpboard" aria-label="Specificaties Jumpboard (los)">
+              <img src="assets/apparatus-jumpboard.jpg" alt="Jumpboard (los) in Diep Bordeaux &amp; Oak" class="card-main-img" loading="lazy">
             </button>
             <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Mega Pro</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Mega Pro">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#181818" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/megaformers/mega-pro.jpg" data-config-model="megaformer" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
+              <h3 class="card-title">Jumpboard (los)</h3>
+              <p class="card-price"><strong>€185</strong> <span>excl. btw</span></p>
+              <div class="prop-color-block">
+                <div class="swatch-row prop-swatch-row" role="group" aria-label="Kies kleur voor Jumpboard (los)">
+                  <button type="button" class="swatch-btn" style="--sw:#C9B396" title="Natural Oak" aria-label="Natural Oak" aria-pressed="false" data-swatch-btn data-swatch-label="Natural Oak"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#5C4033" title="Walnut" aria-label="Walnut" aria-pressed="false" data-swatch-btn data-swatch-label="Walnut"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#F2F2EF" title="Pure White" aria-label="Pure White" aria-pressed="false" data-swatch-btn data-swatch-label="Pure White"></button>
+                  <button type="button" class="swatch-btn" style="--sw:#161616" title="Matte Black" aria-label="Matte Black" aria-pressed="false" data-swatch-btn data-swatch-label="Matte Black"></button>
+                  <button type="button" class="swatch-btn is-active" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="true" data-swatch-btn data-swatch-label="Bordeaux Custom"></button>
+                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur"></button>
                 </div>
+                <p class="prop-color-label">
+                  <strong class="card-finish-name">Bordeaux Custom</strong>
+                  <span> · alle kleuren mogelijk</span>
+                </p>
+                <p class="studio-match-chip" hidden>Match met jouw Reformer: <strong class="studio-match-color"></strong></p>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Matte Black</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€5.290</strong> <span>excl. btw</span> <em class="rent-inline">· €189/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="megaformer|Matte Black">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-mega-pro">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-mega-pro">Specs</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Mega 5: Mega Mini Pro -->
-          <article class="visual-card" data-card-product="sculpt-mega-mini-pro" data-selected-color="Matte Black" data-selected-img="assets/megaformers/mega-mini-pro.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-mega-mini-pro" aria-label="Specificaties SCULPT Mega Mini Pro">
-              <img src="assets/megaformers/mega-mini-pro.jpg" alt="SCULPT Mega Mini Pro" class="card-main-img">
-              <span class="card-tag">MINI PRO</span>
-              <span class="card-rent-pill">Kopen of huren</span>
-            </button>
-            <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Mega Mini Pro</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Mega Mini Pro">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#181818" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/megaformers/mega-mini-pro.jpg" data-config-model="megaformer" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
+              <div class="prop-order-row">
+                <div class="card-qty-stepper" aria-label="Aantal voor Jumpboard (los)">
+                  <button type="button" class="card-qty-btn" data-card-qty-dec aria-label="Minder">&minus;</button>
+                  <input type="number" class="card-qty-input" value="1" min="1" max="500" inputmode="numeric" aria-label="Aantal">
+                  <button type="button" class="card-qty-btn" data-card-qty-inc aria-label="Meer">+</button>
                 </div>
+                <button type="button" class="btn btn-dark btn-xs card-add-btn" data-add-id="part-jumpboard">+ Lijst</button>
               </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Matte Black</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€3.690</strong> <span>excl. btw</span> <em class="rent-inline">· €135/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="megaformer|Matte Black">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-mega-mini-pro">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-mega-mini-pro">Specs</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Mega 6: Mega Mini -->
-          <article class="visual-card" data-card-product="sculpt-mega-mini" data-selected-color="Matte Black" data-selected-img="assets/megaformers/mega-mini.jpg">
-            <button type="button" class="visual-card-media is-studio-cutout" data-spec-id="sculpt-mega-mini" aria-label="Specificaties SCULPT Mega Mini">
-              <img src="assets/megaformers/mega-mini.jpg" alt="SCULPT Mega Mini" class="card-main-img">
-              <span class="card-tag">COMPACT</span>
-              <span class="card-rent-pill">Kopen of huren</span>
-            </button>
-            <div class="visual-card-body">
-              <div class="card-top-row">
-                <h3 class="card-title">SCULPT Mega Mini</h3>
-                <div class="swatch-row" role="group" aria-label="Kies kleur SCULPT Mega Mini">
-                  <button type="button" class="swatch-btn is-active" style="--sw:#181818" title="Matte Black" aria-label="Matte Black" aria-pressed="true" data-swatch-btn data-swatch-label="Matte Black" data-swatch-img="assets/megaformers/mega-mini.jpg" data-config-model="megaformer" data-config-finish="Matte Black"></button>
-                  <button type="button" class="swatch-btn" style="--sw:#5B2029" title="Bordeaux Custom" aria-label="Bordeaux Custom" aria-pressed="false" data-swatch-btn data-swatch-label="Bordeaux Custom" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
-                  <button type="button" class="swatch-btn swatch-btn-custom" title="Eigen studio-kleur (alle kleuren mogelijk)" aria-label="Eigen studio-kleur" aria-pressed="false" data-swatch-btn data-swatch-label="Eigen studio-kleur" data-swatch-img="assets/megaformers/mega-bordeaux.jpg" data-config-model="megaformer" data-config-finish="Bordeaux Custom"></button>
-                </div>
-              </div>
-              <p class="card-finish-row">Kleur: <strong class="card-finish-name">Matte Black</strong> <span class="all-colors-note">· Alle kleuren mogelijk</span></p>
-              <p class="card-price"><strong>€3.190</strong> <span>excl. btw</span> <em class="rent-inline">· €119/mnd huur</em></p>
-              <div class="card-actions-compact">
-                <button type="button" class="btn btn-dark btn-xs" data-select-config="megaformer|Matte Black">Configureer</button>
-                <button type="button" class="btn btn-ghost-dark btn-xs" data-add-id="sculpt-mega-mini">+ Lijst</button>
-                <button type="button" class="btn btn-link-subtle btn-xs" data-spec-id="sculpt-mega-mini">Specs</button>
-              </div>
+              <button type="button" class="btn btn-link-subtle btn-xs prop-specs-link" data-spec-id="part-jumpboard">Specs</button>
             </div>
           </article>
         </div>

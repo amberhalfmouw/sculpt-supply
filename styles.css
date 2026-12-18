@@ -2778,3 +2778,116 @@ a {
   gap: 10px;
   align-items: center;
 }
+
+
+/* === MEGAFORMER MODEL PILLS & APPARATUS 4-COL GRID === */
+#megaformers,
+#apparatus {
+  scroll-margin-top: 96px;
+}
+
+.mega-model-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 6px 0 4px;
+}
+
+.mega-model-pill {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: #FFFFFF;
+  color: var(--ink-muted);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 4px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.mega-model-pill:hover {
+  border-color: var(--bordeaux);
+  color: var(--bordeaux);
+}
+
+.mega-model-pill.is-active {
+  background: var(--bordeaux);
+  border-color: var(--bordeaux);
+  color: #FFFFFF;
+}
+
+.apparatus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (min-width: 1080px) {
+  .apparatus-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+.apparatus-card .visual-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px;
+}
+
+@media (min-width: 1080px) {
+  .apparatus-card .visual-card-body {
+    padding: 16px;
+  }
+}
+
+.apparatus-card .card-title {
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.studio-match-chip {
+  margin: 4px 0 0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--bordeaux-soft);
+  color: var(--bordeaux);
+  font-size: 11px;
+  line-height: 1.35;
+  font-weight: 500;
+}
+
+.studio-match-chip strong {
+  font-weight: 600;
+  color: var(--bordeaux-dark, #42151C);
+}
+
+@media (max-width: 560px) {
+  .apparatus-grid {
+    gap: 10px;
+  }
+  .apparatus-card .visual-card-body {
+    padding: 11px;
+  }
+  .apparatus-card .card-title {
+    font-size: 13.5px;
+  }
+  .apparatus-card .prop-swatch-row .swatch-btn {
+    width: 16px;
+    height: 16px;
+  }
+  .apparatus-card .card-qty-stepper {
+    height: 30px;
+  }
+  .apparatus-card .card-qty-btn {
+    width: 22px;
+  }
+  .apparatus-card .card-qty-input {
+    width: 26px;
+  }
+}
