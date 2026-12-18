@@ -1360,7 +1360,7 @@
     });
 
     cfgSpaceHint.textContent = getSpaceAdvice(c.qty);
-    addonInstallPrice.textContent = c.installIncluded ? "Inbegrepen" : "+€490";
+    addonInstallPrice.textContent = c.installIncluded ? "Op aanvraag" : "+€490";
 
     const previewSrc = getConfigPreviewImage(state.cfg.model, c.finish);
     if (sumPreviewImg.getAttribute("src") !== previewSrc) {
@@ -1392,7 +1392,7 @@
       lines.push(["Full Studio Branding (eigen logo)", "Op maat"]);
     }
     if (state.cfg.install) {
-      lines.push(["A tot Z opbouw, indeling & plaatsing", c.installIncluded ? "Inbegrepen" : formatEUR(c.installSub)]);
+      lines.push(["A tot Z opbouw, indeling & plaatsing", c.installIncluded ? "Op aanvraag" : formatEUR(c.installSub)]);
     }
     if (state.cfg.jumpbox) {
       lines.push([`${c.qty}× Jumpboard & Sitting Box${c.isRent ? " (eenmalig)" : ""}`, formatEUR(c.jumpboxSub)]);
