@@ -1138,6 +1138,7 @@
     specModalQty: 1,
     specModalColor: "",
     specModalImage: "",
+    brandPreview: "",
     lastConfirmationText: ""
   };
 
@@ -1200,6 +1201,10 @@
   const specCat = document.getElementById("spec-modal-cat");
   const specTitle = document.getElementById("spec-modal-title");
   const specImg = document.getElementById("spec-modal-img");
+  const specLogoWrap = document.getElementById("spec-modal-logo");
+  const specLogoText = document.getElementById("spec-modal-logo-text");
+  const studioBrandInput = document.getElementById("studio-brand-input");
+  const studioBrandReset = document.getElementById("studio-brand-reset");
   const specPrice = document.getElementById("spec-modal-price");
   const specUnit = document.getElementById("spec-modal-unit");
   const specDesc = document.getElementById("spec-modal-desc");
@@ -1261,6 +1266,10 @@
   function openDrawer() {
     closeMobileMenu();
     closeSpecModal();
+    const qStudio = document.getElementById("q-studio");
+    if (qStudio && !qStudio.value.trim() && state.brandPreview.trim()) {
+      qStudio.value = state.brandPreview.trim();
+    }
     drawerBackdrop.hidden = false;
     drawer.hidden = false;
     document.body.style.overflow = "hidden";
@@ -1464,10 +1473,42 @@
     `).join("");
   }
 
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function getBrandPreviewLabel() {
+    const cleaned = (state.brandPreview || "").trim();
+    return cleaned ? cleaned.toUpperCase() : "YOUR LOGO";
+  }
+
+  function syncPropBrandOverlays() {
+    const hasCustom = Boolean((state.brandPreview || "").trim());
+    const label = getBrandPreviewLabel();
+    document.querySelectorAll("#catalog-grid .prop-logo-overlay").forEach((wrap) => {
+      wrap.classList.toggle("is-custom-brand", hasCustom);
+      const mark = wrap.querySelector(".prop-logo-mark");
+      if (mark) mark.textContent = label;
+    });
+    if (specLogoWrap && specLogoText) {
+      specLogoWrap.classList.toggle("is-custom-brand", hasCustom);
+      specLogoText.textContent = label;
+    }
+    if (studioBrandReset) {
+      studioBrandReset.hidden = !hasCustom;
+    }
+  }
+
   function renderCatalog() {
     const items = state.filter === "all"
       ? PRODUCTS
       : PRODUCTS.filter((p) => p.category === state.filter);
+    const hasCustomBrand = Boolean((state.brandPreview || "").trim());
+    const brandLabel = escapeHtml(getBrandPreviewLabel());
 
     catalogGrid.innerHTML = items.map((p) => {
       const swatches = getProductSwatches(p);
@@ -1478,6 +1519,7 @@
       <article class="visual-card${isProp ? " is-prop-card" : ""}" data-product-id="${p.id}" data-selected-color="${defaultColor}" data-selected-img="${p.image}">
         <button type="button" class="visual-card-media${isStudioCutout ? " is-studio-cutout" : ""}" data-spec-id="${p.id}" aria-label="Specificaties ${p.name}">
           <img src="${p.image}" alt="${p.name}" class="card-main-img" loading="lazy">
+          ${isProp ? `<span class="prop-logo-overlay${hasCustomBrand ? " is-custom-brand" : ""}" aria-hidden="true"><span class="prop-logo-mark">${brandLabel}</span></span>` : ""}
           
           ${p.rentPrice ? `<span class="card-rent-pill">Kopen / ${formatEUR(p.rentPrice)} mnd</span>` : ""}
         </button>
@@ -1644,6 +1686,9 @@
       lines.push(`Btw (21%): ${formatEUR(vat)}`);
       lines.push(`Totaal incl. btw: ${formatEUR(grand)}`);
     }
+    if (state.brandPreview && state.brandPreview.trim()) {
+      lines.push(`Custom studio logo op props: ${state.brandPreview.trim().toUpperCase()}`);
+    }
     if (extraContact) {
       lines.push("");
       lines.push(`Referentie: ${extraContact.ref}`);
@@ -1689,6 +1734,12 @@
     specTitle.textContent = p.name;
     specImg.src = state.specModalImage;
     specImg.alt = state.specModalColor ? `${p.name} in ${state.specModalColor}` : p.name;
+    if (specLogoWrap && specLogoText) {
+      const isPropModal = p.category === "props";
+      specLogoWrap.hidden = !isPropModal;
+      specLogoWrap.classList.toggle("is-custom-brand", Boolean((state.brandPreview || "").trim()));
+      specLogoText.textContent = getBrandPreviewLabel();
+    }
     specPrice.textContent = formatEUR(p.price);
     specUnit.textContent = p.rentPrice ? `${p.unit} · of ${formatEUR(p.rentPrice)}/mnd huur` : p.unit;
     specDesc.textContent = p.summary;
@@ -2198,6 +2249,22 @@
       e.target.value = String(val);
     }
   });
+
+  // Live Custom Studio Branding Preview on all 28 Studio Props
+  if (studioBrandInput) {
+    studioBrandInput.addEventListener("input", () => {
+      state.brandPreview = studioBrandInput.value.slice(0, 24);
+      syncPropBrandOverlays();
+    });
+  }
+  if (studioBrandReset && studioBrandInput) {
+    studioBrandReset.addEventListener("click", () => {
+      studioBrandInput.value = "";
+      state.brandPreview = "";
+      syncPropBrandOverlays();
+      studioBrandInput.focus();
+    });
+  }
 
   // Initial Render
   renderConfigurator();
