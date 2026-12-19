@@ -996,19 +996,21 @@
         { label: "Eigen studio-kleur", hex: null, custom: true, img: "assets/megaformers/mega-bordeaux.jpg", cfgModel: "megaformer", cfgFinish: "Bordeaux Custom" }
       ];
     }
-    if (
-      product.id === "sculpt-pilates-chair" ||
-      product.id === "sculpt-ladder-barrel" ||
-      product.id === "part-sitting-box" ||
-      product.id === "part-jumpboard"
-    ) {
+    const apparatusSlugMap = {
+      "sculpt-pilates-chair": "chair",
+      "sculpt-ladder-barrel": "barrel",
+      "part-sitting-box": "sitting-box",
+      "part-jumpboard": "jumpboard"
+    };
+    if (apparatusSlugMap[product.id]) {
+      const slug = apparatusSlugMap[product.id];
       return [
-        { label: "Walnut", hex: "#5C4033" },
-        { label: "Natural Oak", hex: "#C9B396" },
-        { label: "Pure White", hex: "#F2F2EF" },
-        { label: "Matte Black", hex: "#161616" },
-        { label: "Bordeaux Custom", hex: "#5B2029" },
-        { label: "Eigen studio-kleur", hex: null, custom: true }
+        { label: "Walnut", hex: "#5C4033", img: `assets/apparatus-${slug}.jpg` },
+        { label: "Natural Oak", hex: "#C9B396", img: `assets/apparatus-${slug}-oak.jpg` },
+        { label: "Pure White", hex: "#F2F2EF", img: `assets/apparatus-${slug}-white.jpg` },
+        { label: "Matte Black", hex: "#161616", img: `assets/apparatus-${slug}-black.jpg` },
+        { label: "Bordeaux Custom", hex: "#5B2029", img: `assets/apparatus-${slug}-bordeaux.jpg` },
+        { label: "Eigen studio-kleur", hex: null, custom: true, img: `assets/apparatus-${slug}-bordeaux.jpg` }
       ];
     }
     if (product.category === "props") {
@@ -1076,6 +1078,16 @@
           b.classList.toggle("is-active", active);
           b.setAttribute("aria-pressed", String(active));
         });
+        const matchImg = matchBtn.getAttribute("data-swatch-img") || "";
+        if (matchImg) {
+          card.setAttribute("data-selected-img", matchImg);
+          const imgEl = card.querySelector(".card-main-img, .visual-card-media img");
+          if (imgEl && imgEl.getAttribute("src") !== matchImg) {
+            imgEl.src = matchImg;
+            const titleEl = card.querySelector(".card-title");
+            imgEl.alt = `${titleEl ? titleEl.textContent : "SCULPT SUPPLY"} in ${colorLabel}`;
+          }
+        }
       }
 
       card.setAttribute("data-selected-color", colorLabel);
