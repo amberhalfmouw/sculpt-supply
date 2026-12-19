@@ -158,7 +158,7 @@
       price: 2950,
       rentPrice: 109,
       unit: "excl. btw",
-      image: "assets/reformer-aluminum.jpg",
+      image: "assets/reformer-aluminum.jpg?v=20261219h",
       summary: "Full-track geanodiseerd aluminium studioframe met ultra-strakke industriële belijning en zware commerciële loopwagen.",
       customNote: "Full Studio Branding: eigen kleur frame, 20+ leerkleuren en subtiel studio-logo mogelijk.",
       specs: [
@@ -180,7 +180,7 @@
       price: 2190,
       rentPrice: 89,
       unit: "excl. btw",
-      image: "assets/reformer-folding.jpg",
+      image: "assets/reformer-folding.jpg?v=20261219h",
       summary: "Inklapbare studio-grade Reformer in Oak of aluminium met geïntegreerde transportwielen voor hybride zalen.",
       customNote: "Ideaal voor studio's die één ruimte flexibel inzetten voor zowel Mat als Reformer lessen.",
       specs: [
@@ -201,7 +201,7 @@
       price: 3950,
       rentPrice: 139,
       unit: "excl. btw",
-      image: "assets/reformer-noir.jpg",
+      image: "assets/reformer-noir.jpg?v=20261219h",
       summary: "Complete Reformer met geïntegreerde RVS half-trapeze Tower, push-through bar, roll-back bar en mat converter.",
       customNote: "Full Studio Branding: leverbaar in Matte Black, Oak, Walnut en elke custom bekledingskleur.",
       specs: [
@@ -221,7 +221,7 @@
       price: 4850,
       rentPrice: 169,
       unit: "excl. btw",
-      image: "assets/reformer-cadillac.jpg",
+      image: "assets/reformer-cadillac.jpg?v=20261219h",
       summary: "Volledige commerciële Reformer + Cadillac Trapeze Table voor 1-op-1 privésessies, revalidatie en premium studio's.",
       customNote: "Volledig op maat leverbaar in jouw eigen houttint, bekledingskleur en studio-gravure.",
       specs: [
@@ -905,7 +905,7 @@
       shortTag: "ALUMINUM PRO",
       price: 2950,
       rentPrice: 109,
-      image: "assets/reformer-aluminum.jpg"
+      image: "assets/reformer-aluminum.jpg?v=20261219h"
     },
     folding: {
       id: "sculpt-folding-reformer",
@@ -913,7 +913,7 @@
       shortTag: "FOLDING STUDIO",
       price: 2190,
       rentPrice: 89,
-      image: "assets/reformer-folding.jpg"
+      image: "assets/reformer-folding.jpg?v=20261219h"
     },
     tower: {
       id: "sculpt-tower-reformer",
@@ -921,7 +921,7 @@
       shortTag: "TOWER REFORMER",
       price: 3950,
       rentPrice: 139,
-      image: "assets/reformer-noir.jpg"
+      image: "assets/reformer-noir.jpg?v=20261219h"
     },
     cadillac: {
       id: "sculpt-combo-cadillac",
@@ -929,7 +929,7 @@
       shortTag: "COMBO CADILLAC",
       price: 4850,
       rentPrice: 169,
-      image: "assets/reformer-cadillac.jpg"
+      image: "assets/reformer-cadillac.jpg?v=20261219h"
     }
   };
 
@@ -970,10 +970,10 @@
     }
     if (product.id === "sculpt-tower-reformer") {
       return [
-        { label: "Matte Black", hex: "#161616", img: "assets/reformer-noir.jpg", cfgModel: "tower", cfgFinish: "Matte Black" },
+        { label: "Matte Black", hex: "#161616", img: "assets/reformer-noir.jpg?v=20261219h", cfgModel: "tower", cfgFinish: "Matte Black" },
         { label: "Natural Oak", hex: "#C9B396", cfgModel: "tower", cfgFinish: "Natural Oak" },
         { label: "Walnut", hex: "#5C4033", cfgModel: "tower", cfgFinish: "Walnut" },
-        { label: "Custom · Your Color", hex: null, custom: true, img: "assets/reformer-tower-bordeaux.jpg", cfgModel: "tower", cfgFinish: "Custom · Your Color" }
+        { label: "Custom · Your Color", hex: null, custom: true, img: "assets/reformer-tower-bordeaux.jpg?v=20261219h", cfgModel: "tower", cfgFinish: "Custom · Your Color" }
       ];
     }
     if (product.id === "sculpt-combo-cadillac") {
@@ -1035,8 +1035,8 @@
       return "assets/reformer-pro.jpg?v=20261219f";
     }
     if (modelKey === "tower") {
-      if (finish === "Custom · Your Color") return "assets/reformer-tower-bordeaux.jpg";
-      return "assets/reformer-noir.jpg";
+      if (finish === "Custom · Your Color") return "assets/reformer-tower-bordeaux.jpg?v=20261219h";
+      return "assets/reformer-noir.jpg?v=20261219h";
     }
     if (modelKey === "megaformer") {
       if (finish === "Custom · Your Color") return "assets/megaformers/mega-bordeaux.jpg";
