@@ -242,7 +242,7 @@
       variant: "33 cm · Custom logo mogelijk",
       price: 22,
       unit: "excl. btw",
-      image: "assets/props/prop-pilates-circle.jpg",
+      image: "assets/props/prop-pilates-circle.jpg?v=20261219i",
       summary: "Professionele Pilates Ring (33 × 33 cm) met dubbele ergonomische foam handgrepen en consistente weerstand.",
       customNote: "Full Studio Branding: leverbaar in jouw studiokleur met eigen logo op de greep of ring.",
       specs: [
@@ -260,7 +260,7 @@
       variant: "20 cm · Anti-burst · Custom logo",
       price: 9,
       unit: "excl. btw",
-      image: "assets/props/prop-pilates-ball.jpg",
+      image: "assets/props/prop-pilates-ball.jpg?v=20261219i",
       summary: "Matte anti-burst soft Pilates bal (20 cm) met fijne grip voor core, inner-thigh en stabiliteitstraining.",
       customNote: "Full Studio Branding: bedrukking met jouw eigen studio-logo mogelijk.",
       specs: [
@@ -278,7 +278,7 @@
       variant: "1,5 kg · 8,5 cm · Custom logo",
       price: 16,
       unit: "excl. btw",
-      image: "assets/props/prop-weighted-ball.jpg",
+      image: "assets/props/prop-weighted-ball.jpg?v=20261219i",
       summary: "Compacte soft-touch gewichtsbal van 1,5 kg (8,5 × 8,5 cm) met fijne grip voor arm- en schouderwerk op de Reformer.",
       customNote: "Full Studio Branding: leverbaar in minimalistische tinten met subtiel studio-logo.",
       specs: [
@@ -296,7 +296,7 @@
       variant: "3 maten · Anti-burst · Custom logo",
       price: 24,
       unit: "excl. btw",
-      image: "assets/props/prop-balance-ball.jpg",
+      image: "assets/props/prop-balance-ball.jpg?v=20261219i",
       summary: "Commerciële studio Balance Ball verkrijgbaar in 55, 65 en 75 cm met extra dikke anti-burst wand.",
       customNote: "Full Studio Branding: custom tinten en studio-logo bedrukking mogelijk.",
       specs: [
@@ -314,7 +314,7 @@
       variant: "Ø 58 cm · Incl. tubes · Custom logo",
       price: 69,
       unit: "excl. btw",
-      image: "assets/props/prop-semicircular-ball.jpg",
+      image: "assets/props/prop-semicircular-ball.jpg?v=20261219i",
       summary: "Halve balanstrainer (diameter 58 cm) met verstevigde antislip basis en afneembare weerstandstubes.",
       customNote: "Full Studio Branding: leverbaar in studio-zwart, steengrijs of custom kleur met eigen logo.",
       specs: [
@@ -332,7 +332,7 @@
       variant: "10 lbs (4,5 kg) · Custom kleur & logo",
       price: 34,
       unit: "excl. btw",
-      image: "assets/props/prop-handbag-dumbbell.jpg",
+      image: "assets/props/prop-handbag-dumbbell.jpg?v=20261219i",
       summary: "Sculpturale soft-touch kettlebell / handbag dumbbell (10 lbs) met zijdezachte siliconen afwerking voor boutique studio's.",
       customNote: "Full Studio Branding: eigen tint en subtiele logo-embossing mogelijk.",
       specs: [
@@ -350,7 +350,7 @@
       variant: "1 t/m 10 kg · Custom logo",
       price: 29,
       unit: "excl. btw",
-      image: "assets/props/prop-body-bar.jpg",
+      image: "assets/props/prop-body-bar.jpg?v=20261219i",
       summary: "Commerciële gewichtsstaaf (beschikbaar in 1, 2, 3, 4, 5, 6, 7, 8, 9 en 10 kg) met zachte antislip bekleding.",
       customNote: "Full Studio Branding: kleurgecodeerde einddoppen en eigen studio-logo mogelijk.",
       specs: [
@@ -368,7 +368,7 @@
       variant: "Set van 2 · Pols & enkel · Custom logo",
       price: 28,
       unit: "excl. btw",
-      image: "assets/props/prop-weight-bracelets.jpg",
+      image: "assets/props/prop-weight-bracelets.jpg?v=20261219i",
       summary: "Minimalistische siliconen enkel- en polsgewichten (set van 2) in 1 lb, 2 lb of 4 lb met stevige elastische sluiting.",
       customNote: "Full Studio Branding: eigen studiokleur en logo op band of siliconen blokjes.",
       specs: [
@@ -386,7 +386,7 @@
       variant: "Magneetsluiting · Set van 2 · Custom logo",
       price: 36,
       unit: "excl. btw",
-      image: "assets/props/prop-weight-bracelet-mag.jpg",
+      image: "assets/props/prop-weight-bracelet-mag.jpg?v=20261219i",
       summary: "Luxe enkel- en polsgewicht met snelle magnetische kliksluiting en strakke matte siliconen schakels.",
       customNote: "Full Studio Branding: eigen studio-logo en custom kleurpalet beschikbaar.",
       specs: [
@@ -404,7 +404,7 @@
       variant: "Anti-roll siliconen · Custom logo",
       price: 12,
       unit: "excl. btw",
-      image: "assets/props/prop-band-silicone.jpg",
+      image: "assets/props/prop-band-silicone.jpg?v=20261219i",
       summary: "Zijdezachte matte siliconen weerstandsband die niet oprolt, geen haren trekt en moeiteloos schoon te maken is.",
       customNote: "Full Studio Branding: in 6+ tinten met jouw studio-logo gedrukt.",
       specs: [
@@ -422,7 +422,7 @@
       variant: "3-delige set · Geweven · Custom label",
       price: 19,
       unit: "excl. btw",
-      image: "assets/props/prop-band-knitted.jpg",
+      image: "assets/props/prop-band-knitted.jpg?v=20261219i",
       summary: "3-delige set stevige geweven booty- en beenbanden met antislip binnenzijde en opbergzakje.",
       customNote: "Full Studio Branding: geweven studio-label en custom tinten per weerstand.",
       specs: [
@@ -440,7 +440,7 @@
       variant: "Lange studio banden · Custom logo",
       price: 14,
       unit: "excl. btw",
-      image: "assets/props/prop-band-latex.jpg",
+      image: "assets/props/prop-band-latex.jpg?v=20261219i",
       summary: "Elastische lange weerstandsbanden en stretch sheets in TPE of natuurlijk latex voor Reformer en Mat lessen.",
       customNote: "Full Studio Branding: custom kleuren en logo-bedrukking mogelijk.",
       specs: [
@@ -458,7 +458,7 @@
       variant: "5 mm PU-Rubber of 8 mm TPE · Custom logo",
       price: 38,
       unit: "excl. btw",
-      image: "assets/props/prop-pilates-mat.jpg",
+      image: "assets/props/prop-pilates-mat.jpg?v=20261219i",
       summary: "High-grip commerciële studio Pilates mat in 5 mm natuurrubber + PU of zachte 8 mm TPE demping.",
       customNote: "Full Studio Branding: lasergravure of reliëfprint van jouw eigen studio-logo.",
       specs: [
@@ -476,7 +476,7 @@
       variant: "20 × 30 cm · Carriage grip · Custom logo",
       price: 7,
       unit: "excl. btw",
-      image: "assets/props/prop-antislip-mat.jpg",
+      image: "assets/props/prop-antislip-mat.jpg?v=20261219i",
       summary: "Antislip gripmatje (20 × 30 cm) voor extra houvast op de Reformer carriage, sitting box of platform.",
       customNote: "Full Studio Branding: direct in bulk op voorraad in zwart of studiokleur.",
       specs: [
@@ -494,7 +494,7 @@
       variant: "High-density · Custom kleur & logo",
       price: 11,
       unit: "excl. btw",
-      image: "assets/props/prop-knee-pads.jpg",
+      image: "assets/props/prop-knee-pads.jpg?v=20261219i",
       summary: "Comfortabele high-density knie- en polspads voor knielend Reformer- en Matwerk.",
       customNote: "Full Studio Branding: leverbaar in jouw eigen studiokleur met logo-embossing.",
       specs: [
@@ -512,7 +512,7 @@
       variant: "Textuur · Myofascial · Custom logo",
       price: 18,
       unit: "excl. btw",
-      image: "assets/props/prop-foam-roller.jpg",
+      image: "assets/props/prop-foam-roller.jpg?v=20261219i",
       summary: "Stevige holle EVA foam roller met triggerpoint-profiel voor mobiliteit en herstel na de les.",
       customNote: "Full Studio Branding: eigen studiokleur en logo op de zijkant of roller.",
       specs: [
@@ -530,7 +530,7 @@
       variant: "Gladde studio roller · Custom logo",
       price: 22,
       unit: "excl. btw",
-      image: "assets/props/prop-pilates-column.jpg",
+      image: "assets/props/prop-pilates-column.jpg?v=20261219i",
       summary: "Volledig gladde commerciële Pilates roller (45, 60 of 90 cm) voor wervelkolom-mobilisatie en balans.",
       customNote: "Full Studio Branding: eigen kleur en subtiel logo aan het uiteinde.",
       specs: [
@@ -548,7 +548,7 @@
       variant: "Dubbelzijdig · Custom kleur & logo",
       price: 8,
       unit: "excl. btw",
-      image: "assets/props/prop-core-sliders.jpg",
+      image: "assets/props/prop-core-sliders.jpg?v=20261219i",
       summary: "Dubbelzijdige core sliders (glad voor tapijt, zachte foam voor harde vloeren) voor lunges en planks.",
       customNote: "Full Studio Branding: direct met jouw studio-logo bedrukt vanaf lage aantallen.",
       specs: [
@@ -566,7 +566,7 @@
       variant: "Combed cotton · Custom ingebreid logo",
       price: 6,
       unit: "excl. btw (vanaf 50 paar)",
-      image: "assets/props/prop-grip-socks.jpg",
+      image: "assets/props/prop-grip-socks.jpg?v=20261219i",
       summary: "Ribbed crew studio grip-sokken van gekamd katoen met duurzame siliconen antislipzool. Perfect voor verkoop aan de balie.",
       customNote: "Full Studio Branding: jouw eigen studio-logo ingebreid én als antislip-patroon onder de zool!",
       specs: [
@@ -584,7 +584,7 @@
       variant: "Vijfteen design · Custom logo",
       price: 7,
       unit: "excl. btw (vanaf 50 paar)",
-      image: "assets/props/prop-five-toe-socks.jpg",
+      image: "assets/props/prop-five-toe-socks.jpg?v=20261219i",
       summary: "Anatomische vijfteen grip-sokken voor maximale teen-articulatie en extra stabiliteit op de footbar.",
       customNote: "Full Studio Branding: custom kleurpalet en eigen studio-logo op de voet of zool.",
       specs: [
@@ -602,7 +602,7 @@
       variant: "100% natuurkurk · Lasergravure logo",
       price: 13,
       unit: "excl. btw",
-      image: "assets/props/prop-cork-block.jpg",
+      image: "assets/props/prop-cork-block.jpg?v=20261219i",
       summary: "Massief, stabiel natuurkurk Pilates- en yogablok met afgeronde randen en warme architecturale uitstraling.",
       customNote: "Full Studio Branding: messcherpe lasergravure van jouw studio-logo.",
       specs: [
@@ -620,7 +620,7 @@
       variant: "Lichtgewicht foam · Custom logo",
       price: 8,
       unit: "excl. btw",
-      image: "assets/props/prop-eva-block.jpg",
+      image: "assets/props/prop-eva-block.jpg?v=20261219i",
       summary: "Lichtgewicht high-density EVA blok voor zachte ondersteuning onder hoofd, heupen of handen.",
       customNote: "Full Studio Branding: leverbaar in jouw eigen studiokleur met logo-embossing.",
       specs: [
@@ -638,7 +638,7 @@
       variant: "Hygiënische hoes · Custom logo",
       price: 10,
       unit: "excl. btw",
-      image: "assets/props/prop-silicone-block.jpg",
+      image: "assets/props/prop-silicone-block.jpg?v=20261219i",
       summary: "Zijdezachte matte siliconen hoes om EVA-blokken waterafstotend, desinfecteerbaar en optisch als nieuw te houden.",
       customNote: "Full Studio Branding: eigen tint en subtiel logo op de voorzijde.",
       specs: [
@@ -656,7 +656,7 @@
       variant: "Tot 100 kg · Custom logo",
       price: 26,
       unit: "excl. btw",
-      image: "assets/props/prop-yoga-wheel.jpg",
+      image: "assets/props/prop-yoga-wheel.jpg?v=20261219i",
       summary: "Versterkt studio wiel (belastbaar tot 100 kg) met zachte TPE buitenzijde voor borst- en rugextensie.",
       customNote: "Full Studio Branding: eigen buitenkleur en logo-bedrukking mogelijk.",
       specs: [
@@ -674,7 +674,7 @@
       variant: "Stevig katoen · Custom geweven label",
       price: 9,
       unit: "excl. btw",
-      image: "assets/props/prop-yoga-strap.jpg",
+      image: "assets/props/prop-yoga-strap.jpg?v=20261219i",
       summary: "Extra stevige katoenen stretch- en alignmentband met dubbele metalen D-ring sluiting.",
       customNote: "Full Studio Branding: leverbaar in custom kleur met geweven studio-label.",
       specs: [
@@ -692,7 +692,7 @@
       variant: "Voet & enkel · Klassieke tool",
       price: 24,
       unit: "excl. btw",
-      image: "assets/props/prop-toe-corrector.jpg",
+      image: "assets/props/prop-toe-corrector.jpg?v=20261219i",
       summary: "Klassieke Joseph Pilates voet- en teentrainer met gekalibreerde veer voor voetboog- en enkelkracht.",
       customNote: "Compacte studio-essential voor 1-op-1 sessies en voetstabiliteit.",
       specs: [
@@ -710,7 +710,7 @@
       variant: "Geribbeld profiel · Custom logo",
       price: 7,
       unit: "excl. btw",
-      image: "assets/props/prop-massage-ball.jpg",
+      image: "assets/props/prop-massage-ball.jpg?v=20261219i",
       summary: "Sculpturale myofasciale massagebal (158 g) met subtiel geribbeld profiel voor voeten, schouders en heupen.",
       customNote: "Full Studio Branding: eigen tinten en logo-opdruk mogelijk.",
       specs: [
@@ -728,7 +728,7 @@
       variant: "Roller stick · Custom logo",
       price: 12,
       unit: "excl. btw",
-      image: "assets/props/prop-massage-stick.jpg",
+      image: "assets/props/prop-massage-stick.jpg?v=20261219i",
       summary: "Ergonomische massage roller stick met soepel draaiende segmenten voor snelle spierontspanning.",
       customNote: "Full Studio Branding: leverbaar in zwart/neutraal met eigen logo op de greep.",
       specs: [
@@ -1007,20 +1007,20 @@
       ];
     }
     if (product.category === "props") {
-      const base = (product.image || "").replace(/\.jpg$/i, "");
+      const base = (product.image || "").replace(/\.jpg(\?.*)?$/i, "");
       if (product.id === "prop-cork-block") {
         return [
-          { label: "Natural Cork", hex: "#C8A47B", img: `${base}-beige.jpg` },
-          { label: "Espresso", hex: "#5C4336", img: `${base}-espresso.jpg` },
-          { label: "Matte Black", hex: "#181818", img: `${base}-black.jpg` },
-          { label: "Custom · Your Color", hex: null, custom: true, img: `${base}-custom.jpg` }
+          { label: "Natural Cork", hex: "#C8A47B", img: `${base}-beige.jpg?v=20261219i` },
+          { label: "Espresso", hex: "#5C4336", img: `${base}-espresso.jpg?v=20261219i` },
+          { label: "Matte Black", hex: "#181818", img: `${base}-black.jpg?v=20261219i` },
+          { label: "Custom · Your Color", hex: null, custom: true, img: `${base}-custom.jpg?v=20261219i` }
         ];
       }
       return [
-        { label: "Milky Beige", hex: "#DDD3C5", img: `${base}-beige.jpg` },
-        { label: "Espresso", hex: "#5C4336", img: `${base}-espresso.jpg` },
-        { label: "Matte Black", hex: "#181818", img: `${base}-black.jpg` },
-        { label: "Custom · Your Color", hex: null, custom: true, img: `${base}-custom.jpg` }
+        { label: "Milky Beige", hex: "#DDD3C5", img: `${base}-beige.jpg?v=20261219i` },
+        { label: "Espresso", hex: "#5C4336", img: `${base}-espresso.jpg?v=20261219i` },
+        { label: "Matte Black", hex: "#181818", img: `${base}-black.jpg?v=20261219i` },
+        { label: "Custom · Your Color", hex: null, custom: true, img: `${base}-custom.jpg?v=20261219i` }
       ];
     }
     return [];
