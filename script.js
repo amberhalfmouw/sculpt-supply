@@ -14,7 +14,7 @@
       price: 2690,
       rentPrice: 99,
       unit: "excl. btw",
-      image: "assets/reformer-pro.jpg?v=20261219j",
+      image: "assets/reformer-pro.jpg?v=20261219m",
       summary: "Commerciële studio Reformer in massief Natural Oak, Maple, Walnut, Pure White of Matte Black met fluisterstille carriage.",
       customNote: "Full Studio Branding: eigen houtsoort, 20+ leerkleuren en subtiele logo-gravure op elke machine.",
       specs: [
@@ -889,7 +889,7 @@
       shortTag: "CLASSIC",
       price: 2690,
       rentPrice: 99,
-      image: "assets/reformer-pro.jpg?v=20261219j"
+      image: "assets/reformer-pro.jpg?v=20261219m"
     },
     megaformer: {
       id: "sculpt-mega-s3",
@@ -945,11 +945,11 @@
     if (!product) return [];
     if (product.id === "sculpt-classic-reformer") {
       return [
-        { label: "Walnut", hex: "#5C4033", img: "assets/reformer-walnut.jpg?v=20261219j", cfgModel: "classic", cfgFinish: "Walnut" },
-        { label: "Natural Oak", hex: "#C9B396", img: "assets/reformer-pro.jpg?v=20261219j", cfgModel: "classic", cfgFinish: "Natural Oak" },
-        { label: "Pure White", hex: "#F2F2EF", img: "assets/reformer-white.jpg?v=20261219j", cfgModel: "classic", cfgFinish: "Pure White" },
-        { label: "Matte Black", hex: "#161616", img: "assets/reformer-black.jpg?v=20261219j", cfgModel: "classic", cfgFinish: "Matte Black" },
-        { label: "Custom · Your Color", hex: null, custom: true, img: "assets/reformer-bordeaux.jpg?v=20261219j", cfgModel: "classic", cfgFinish: "Custom · Your Color" }
+        { label: "Walnut", hex: "#5C4033", img: "assets/reformer-walnut.jpg?v=20261219m", cfgModel: "classic", cfgFinish: "Walnut" },
+        { label: "Natural Oak", hex: "#C9B396", img: "assets/reformer-pro.jpg?v=20261219m", cfgModel: "classic", cfgFinish: "Natural Oak" },
+        { label: "Pure White", hex: "#F2F2EF", img: "assets/reformer-white.jpg?v=20261219m", cfgModel: "classic", cfgFinish: "Pure White" },
+        { label: "Matte Black", hex: "#161616", img: "assets/reformer-black.jpg?v=20261219m", cfgModel: "classic", cfgFinish: "Matte Black" },
+        { label: "Custom · Your Color", hex: null, custom: true, img: "assets/reformer-bordeaux.jpg?v=20261219m", cfgModel: "classic", cfgFinish: "Custom · Your Color" }
       ];
     }
     if (product.id === "sculpt-aluminum-pro") {
@@ -1028,11 +1028,11 @@
 
   function getConfigPreviewImage(modelKey, finish) {
     if (modelKey === "classic") {
-      if (finish === "Walnut") return "assets/reformer-walnut.jpg?v=20261219j";
-      if (finish === "Pure White") return "assets/reformer-white.jpg?v=20261219j";
-      if (finish === "Matte Black") return "assets/reformer-black.jpg?v=20261219j";
-      if (finish === "Custom · Your Color") return "assets/reformer-bordeaux.jpg?v=20261219j";
-      return "assets/reformer-pro.jpg?v=20261219j";
+      if (finish === "Walnut") return "assets/reformer-walnut.jpg?v=20261219m";
+      if (finish === "Pure White") return "assets/reformer-white.jpg?v=20261219m";
+      if (finish === "Matte Black") return "assets/reformer-black.jpg?v=20261219m";
+      if (finish === "Custom · Your Color") return "assets/reformer-bordeaux.jpg?v=20261219m";
+      return "assets/reformer-pro.jpg?v=20261219m";
     }
     if (modelKey === "tower") {
       if (finish === "Custom · Your Color") return "assets/reformer-tower-bordeaux.jpg?v=20261219k";
