@@ -4415,3 +4415,262 @@ section[id] {
     height: 12px;
   }
 }
+
+/* === SCULPT SUPPLY ORIGINAL EDITORIAL SIGNATURE === */
+:root {
+  --top-bar-h: 34px;
+  --nav-h: 64px;
+}
+
+/* 1. Quiet Static Pure-White Top Bar (NO ticker, NO movement, NO black bar) */
+.top-announcement-static {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--top-bar-h);
+  background: #FFFFFF;
+  color: #6B6560;
+  border-bottom: 1px solid #EFECE7;
+  z-index: 145;
+  display: flex;
+  align-items: center;
+}
+
+.top-announcement-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.top-dot {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .hide-xs { display: none; }
+}
+
+/* 2. Full-Width Crisp White Sticky Editorial Header (replaces floating beige pill) */
+.site-header {
+  position: fixed !important;
+  top: var(--top-bar-h) !important;
+  left: 0 !important;
+  right: 0 !important;
+  padding: 0 !important;
+  pointer-events: auto !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid #EFECE7 !important;
+  box-shadow: none !important;
+  z-index: 140 !important;
+}
+
+.site-header.is-scrolled {
+  background: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 6px 24px rgba(20, 20, 19, 0.04) !important;
+}
+
+.header-pill {
+  max-width: 1320px !important;
+  height: var(--nav-h) !important;
+  padding: 0 20px !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+@media (min-width: 768px) {
+  .header-pill {
+    padding: 0 40px !important;
+  }
+}
+
+.site-header.is-scrolled .header-pill {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.mobile-nav {
+  margin: 0 !important;
+  max-width: none !important;
+  border-radius: 0 !important;
+  background: #FFFFFF !important;
+  border-top: 1px solid #EFECE7 !important;
+  border-bottom: 1px solid #EFECE7 !important;
+  box-shadow: 0 18px 36px rgba(20, 20, 19, 0.08) !important;
+}
+
+/* 3. Framed Editorial Studio Hero with Bottom-Left Architectural Typography */
+.hero-editorial.hero-studio-bleed {
+  margin-top: calc(var(--top-bar-h) + var(--nav-h)) !important;
+  padding: 14px 14px 0 !important;
+  min-height: auto !important;
+  background: #FFFFFF !important;
+  display: block !important;
+}
+
+@media (min-width: 768px) {
+  .hero-editorial.hero-studio-bleed {
+    padding: 20px 28px 0 !important;
+  }
+}
+
+.hero-editorial.hero-studio-bleed .hero-media-wrap {
+  position: relative !important;
+  inset: auto !important;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  height: 70vh;
+  min-height: 500px;
+  max-height: 720px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #EAE5DF;
+}
+
+@media (min-width: 768px) {
+  .hero-editorial.hero-studio-bleed .hero-media-wrap {
+    height: 76vh;
+    min-height: 560px;
+    max-height: 760px;
+    border-radius: 28px;
+  }
+}
+
+.hero-editorial.hero-studio-bleed .hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.hero-editorial.hero-studio-bleed .hero-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(20, 18, 16, 0.04) 0%,
+    rgba(20, 18, 16, 0.14) 48%,
+    rgba(20, 18, 16, 0.64) 100%
+  ) !important;
+}
+
+.hero-editorial.hero-studio-bleed .hero-overlay-content {
+  position: absolute !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-width: 1320px !important;
+  margin: 0 auto !important;
+  padding: 0 32px 36px !important;
+  text-align: left !important;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start !important;
+  justify-content: flex-end !important;
+  z-index: 3;
+}
+
+@media (min-width: 768px) {
+  .hero-editorial.hero-studio-bleed .hero-overlay-content {
+    padding: 0 64px 52px !important;
+  }
+}
+
+.hero-editorial.hero-studio-bleed .hero-eyebrow {
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  padding: 6px 13px;
+  border-radius: 999px;
+  color: #FFFFFF !important;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+  margin-bottom: 14px;
+}
+@media (min-width: 768px) {
+  .hero-editorial.hero-studio-bleed .hero-eyebrow {
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    padding: 6px 14px;
+  }
+}
+
+.hero-editorial.hero-studio-bleed .hero-title {
+  text-align: left !important;
+  max-width: 14ch;
+  font-size: clamp(2.45rem, 5.2vw, 4.35rem) !important;
+  line-height: 1.01 !important;
+  margin: 0 !important;
+}
+
+.hero-editorial.hero-studio-bleed .hero-sub {
+  text-align: left !important;
+  margin: 14px 0 0 !important;
+  max-width: 44ch;
+  color: rgba(255, 255, 255, 0.90) !important;
+}
+
+.hero-editorial.hero-studio-bleed .hero-ctas {
+  justify-content: flex-start !important;
+  margin-top: 22px !important;
+}
+
+.hero-editorial.hero-studio-bleed .hero-underlined-link {
+  display: none !important;
+}
+
+/* Make hero section position:relative so bottom-left overlay anchors accurately inside framed hero */
+.hero-editorial.hero-studio-bleed {
+  position: relative !important;
+}
+
+/* 4. Signature SCULPT SUPPLY Frosted-White Category Tags + Editorial Indices */
+.category-micro-pill {
+  background: rgba(255, 255, 255, 0.90) !important;
+  color: #181716 !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(20, 20, 19, 0.08);
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.12em !important;
+  padding: 6px 12px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.category-tile-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.category-tile-foot .cat-idx {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-deep);
+  letter-spacing: 0.08em;
+}
+
+.category-tile-foot .category-chevron {
+  margin-left: auto;
+}
