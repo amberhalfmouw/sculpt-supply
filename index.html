@@ -8,18 +8,46 @@
   <meta property="og:title" content="SCULPT SUPPLY | Build Your Pilates Studio">
   <meta property="og:description" content="Wij helpen je van A tot Z jouw boutique Pilates studio opzetten. Kopen of huren, inclusief full studio branding.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://sculpt-supply.sites.tab.bot/assets/hero-studio.jpg">
-  <meta name="theme-color" content="#5B2029">
+  <meta property="og:image" content="https://sculpt-supply.sites.tab.bot/assets/hero-studio-clean.jpg">
+  <meta name="theme-color" content="#F5F3EF">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Ultra-Minimal Sticky Header -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
+  <div id="top" class="top-anchor" aria-hidden="true"></div>
+
+  <!-- Top Scrolling Announcement Ticker -->
+  <div class="top-ticker" role="region" aria-label="Mededelingen">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>Kopen of huren</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+        <span>Levering &amp; opbouw in heel Europa</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+        <span>Full Studio Branding op maat</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+        <span>Eigen kleur &amp; logo op elke prop</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+        <span>Kopen of huren</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+        <span>Levering &amp; opbouw in heel Europa</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+        <span>Full Studio Branding op maat</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+        <span>Eigen kleur &amp; logo op elke prop</span><span class="ticker-sep" aria-hidden="true">&middot;</span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span>Kopen of huren</span><span class="ticker-sep">&middot;</span>
+        <span>Levering &amp; opbouw in heel Europa</span><span class="ticker-sep">&middot;</span>
+        <span>Full Studio Branding op maat</span><span class="ticker-sep">&middot;</span>
+        <span>Eigen kleur &amp; logo op elke prop</span><span class="ticker-sep">&middot;</span>
+        <span>Kopen of huren</span><span class="ticker-sep">&middot;</span>
+        <span>Levering &amp; opbouw in heel Europa</span><span class="ticker-sep">&middot;</span>
+        <span>Full Studio Branding op maat</span><span class="ticker-sep">&middot;</span>
+        <span>Eigen kleur &amp; logo op elke prop</span><span class="ticker-sep">&middot;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Frosted-Glass Pill Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-pill">
       <a href="#top" class="brand-wordmark" data-brand-home aria-label="SCULPT SUPPLY naar boven">
         <span class="brand-dot" aria-hidden="true"></span>
         <span>SCULPT SUPPLY</span>
@@ -28,7 +56,7 @@
       <nav class="main-nav" aria-label="Hoofdnavigatie">
         <a href="#reformers">Machines</a>
         <a href="#apparatus">Apparatus</a>
-        <a href="#branding">Studio Branding</a>
+        <a href="#branding">Branding</a>
         <a href="#configurator">Configurator</a>
         <a href="#props">Props</a>
         <a href="#contact">Contact</a>
@@ -39,7 +67,7 @@
           <span>Lijst</span>
           <span class="list-count" id="header-badge-count">0</span>
         </button>
-        <button type="button" class="btn btn-bordeaux btn-sm desktop-only" id="header-cta-btn">Offerte</button>
+        <button type="button" class="btn btn-primary btn-sm desktop-only" id="header-cta-btn">Offerte</button>
         <button type="button" class="menu-toggle" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">
           <span></span>
           <span></span>
@@ -47,78 +75,181 @@
       </div>
     </div>
 
-    <!-- Mobile Nav -->
+    <!-- Mobile Glass Nav -->
     <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#explorer" class="mobile-nav-link">Interactieve Reformer</a>
       <a href="#reformers" class="mobile-nav-link">Machines (Reformers &amp; Megaformer)</a>
       <a href="#apparatus" class="mobile-nav-link">Apparatus &amp; Uitbreidingen</a>
       <a href="#branding" class="mobile-nav-link">Full Studio Branding</a>
       <a href="#configurator" class="mobile-nav-link">Stel je studio samen</a>
-      <a href="#props" class="mobile-nav-link">Studio Props (28 items)</a>
-      <a href="#werkwijze" class="mobile-nav-link">A tot Z opbouw</a>
+      <a href="#props" class="mobile-nav-link">Branded Studio Props (28)</a>
       <a href="#contact" class="mobile-nav-link">Contact</a>
-      <button type="button" class="btn btn-bordeaux btn-block" id="mobile-cta-btn">Offerte aanvragen</button>
+      <button type="button" class="btn btn-primary btn-block" id="mobile-cta-btn">Offerte aanvragen</button>
     </div>
   </header>
 
   <main>
 
-    <!-- 1. BOLD TYPOGRAPHIC DEEP BORDEAUX HERO (CLEAN, ZERO IMAGE CLUTTER) -->
-    <section class="hero-editorial hero-solid-bordeaux" aria-label="SCULPT SUPPLY Hero">
+    <!-- 1. FULL-BLEED EDITORIAL STUDIO HERO -->
+    <section class="hero-editorial hero-studio-bleed" aria-label="SCULPT SUPPLY Hero">
+      <div class="hero-media-wrap" aria-hidden="true">
+        <img src="assets/hero-studio-clean.jpg" alt="" class="hero-bg-img" fetchpriority="high">
+        <div class="hero-scrim"></div>
+      </div>
       <div class="container hero-overlay-content">
-        <h1 class="hero-title">Build Your <em>Pilates</em> Studio</h1>
-        <p class="hero-sub">Wij helpen je van A tot Z jouw boutique Pilates studio opzetten.</p>
+        <p class="hero-eyebrow">BOUTIQUE STUDIO EQUIPMENT &middot; HEEL EUROPA</p>
+        <h1 class="hero-title">Build Your <em>Pilates</em> Studio.</h1>
+        <p class="hero-sub">Kopen of huren &middot; Custom kleur &amp; eigen logo &middot; A tot Z opbouw</p>
         <div class="hero-ctas">
-          <a href="#configurator" class="btn btn-hero-white btn-lg">Stel je studio samen</a>
-          <a href="#reformers" class="hero-text-link">Bekijk collectie <span aria-hidden="true">&rarr;</span></a>
+          <a href="#reformers" class="btn btn-hero-white btn-lg">Bekijk collectie</a>
+          <a href="#configurator" class="btn btn-hero-glass btn-lg">Studio samenstellen</a>
+        </div>
+        <a href="#configurator" class="hero-underlined-link">Kopen of huren</a>
+      </div>
+    </section>
+
+    <!-- 2. DYNAMIC 4-CARD VISUAL CATEGORY STRIP -->
+    <section class="category-intro-section" aria-label="Categorieoverzicht">
+      <div class="container">
+        <p class="category-intro-lead">Start jouw boutique Pilates studio met premium Reformers, Apparatus en volledig gebrande props.</p>
+
+        <div class="category-tile-grid">
+          <a href="#reformers" class="category-tile reveal">
+            <div class="category-tile-media">
+              <span class="category-micro-pill">KOPEN OF HUREN</span>
+              <img src="assets/reformer-walnut.jpg" alt="Studio Machines">
+            </div>
+            <div class="category-tile-foot">
+              <strong>Studio Machines</strong>
+              <span class="category-chevron" aria-hidden="true">&rsaquo;</span>
+            </div>
+          </a>
+
+          <a href="#apparatus" class="category-tile reveal">
+            <div class="category-tile-media">
+              <span class="category-micro-pill">ALLE KLEUREN</span>
+              <img src="assets/apparatus-chair.jpg" alt="Apparatus &amp; Uitbreidingen">
+            </div>
+            <div class="category-tile-foot">
+              <strong>Apparatus &amp; Uitbreidingen</strong>
+              <span class="category-chevron" aria-hidden="true">&rsaquo;</span>
+            </div>
+          </a>
+
+          <a href="#props" class="category-tile reveal">
+            <div class="category-tile-media">
+              <span class="category-micro-pill">YOUR LOGO</span>
+              <img src="assets/props-kit.jpg" alt="Branded Studio Props">
+            </div>
+            <div class="category-tile-foot">
+              <strong>Branded Studio Props</strong>
+              <span class="category-chevron" aria-hidden="true">&rsaquo;</span>
+            </div>
+          </a>
+
+          <a href="#configurator" class="category-tile reveal">
+            <div class="category-tile-media">
+              <span class="category-micro-pill">A TOT Z OPBOUW</span>
+              <img src="assets/reformer-cadillac.jpg" alt="Stel je studio samen">
+            </div>
+            <div class="category-tile-foot">
+              <strong>Stel je studio samen</strong>
+              <span class="category-chevron" aria-hidden="true">&rsaquo;</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- 2. PUNCHY CATEGORY INTRO STRIP WITH VISUAL TILES -->
-    <section class="category-intro-section" aria-label="Categorieoverzicht">
+    <!-- 2B. INTERACTIVE REFORMER + HOTSPOT EXPLORER -->
+    <section class="explorer-section" id="explorer" aria-label="Interactieve Reformer Explorer">
       <div class="container">
-        <h2 class="category-intro-headline">Reformers or props, we&rsquo;ve got <em>everything</em> you need.</h2>
+        <div class="explorer-card reveal">
+          <div class="explorer-top">
+            <div class="explorer-heading">
+              <p class="eyebrow">INTERACTIEVE REFORMER</p>
+              <h2 class="section-title">Ontdek de <em>Reformer</em> van dichtbij.</h2>
+            </div>
 
-        <div class="category-tile-grid">
-          <a href="#reformers" class="category-tile">
-            <div class="category-tile-media">
-              <img src="assets/reformer-pro.jpg" alt="Studio Reformers">
+            <div class="explorer-finishes" role="group" aria-label="Kies hout- of kleuroptie">
+              <button type="button" class="explorer-finish-pill is-active" data-explorer-finish="walnut" data-explorer-img="assets/reformer-walnut.jpg" data-explorer-label="Walnut">
+                <span class="finish-swatch-dot" style="background:#5C3A28;" aria-hidden="true"></span>
+                <span>Walnut</span>
+              </button>
+              <button type="button" class="explorer-finish-pill" data-explorer-finish="oak" data-explorer-img="assets/reformer-pro.jpg" data-explorer-label="Natural Oak">
+                <span class="finish-swatch-dot" style="background:#D8C3A5;" aria-hidden="true"></span>
+                <span>Natural Oak</span>
+              </button>
+              <button type="button" class="explorer-finish-pill" data-explorer-finish="black" data-explorer-img="assets/reformer-black.jpg" data-explorer-label="Matte Black">
+                <span class="finish-swatch-dot" style="background:#1C1C1B;" aria-hidden="true"></span>
+                <span>Matte Black</span>
+              </button>
+              <button type="button" class="explorer-finish-pill" data-explorer-finish="white" data-explorer-img="assets/reformer-white.jpg" data-explorer-label="Pure White">
+                <span class="finish-swatch-dot" style="background:#F3F1EC; border-color: rgba(20,20,19,0.22);" aria-hidden="true"></span>
+                <span>Pure White</span>
+              </button>
+              <button type="button" class="explorer-finish-pill" data-explorer-finish="bordeaux" data-explorer-img="assets/reformer-bordeaux.jpg" data-explorer-label="Bordeaux Custom">
+                <span class="finish-swatch-dot" style="background:#5B2029;" aria-hidden="true"></span>
+                <span>Bordeaux Custom</span>
+              </button>
             </div>
-            <div class="category-tile-foot">
-              <strong>Reformers</strong>
-              <span>Kopen of huren &rarr;</span>
-            </div>
-          </a>
+          </div>
 
-          <a href="#megaformers" class="category-tile">
-            <div class="category-tile-media">
-              <img src="assets/megaformers/mega-s3.jpg" alt="SCULPT Megaformer Collectie">
-            </div>
-            <div class="category-tile-foot">
-              <strong>Megaformer</strong>
-              <span>6 modellen &rarr;</span>
-            </div>
-          </a>
+          <div class="explorer-stage-wrap">
+            <div class="hotspot-stage" id="hotspot-stage">
+              <img src="assets/reformer-walnut.jpg" alt="SCULPT Classic Reformer in Walnut met interactieve hotspots" class="explorer-reformer-img" id="explorer-reformer-img">
 
-          <a href="#props" class="category-tile">
-            <div class="category-tile-media">
-              <img src="assets/props-kit.jpg" alt="Studio Props Collectie">
-            </div>
-            <div class="category-tile-foot">
-              <strong>Studio Props</strong>
-              <span>28 losse essentials &rarr;</span>
-            </div>
-          </a>
+              <!-- 5 Accurate Pulsing + Hotspots (pixel-locked across all 5 Reformer colorways) -->
+              <button type="button" class="hotspot-pin is-active" data-hotspot-btn="1" style="left: 16%; top: 25%;" aria-label="Details bekijken: Footbar" aria-expanded="true">
+                <span class="hotspot-pulse" aria-hidden="true"></span>
+                <span class="hotspot-icon" aria-hidden="true"></span>
+              </button>
 
-          <a href="#branding" class="category-tile category-tile-bordeaux">
-            <div class="category-tile-media">
-              <img src="assets/hero-editorial.jpg" alt="Full Studio Branding">
+              <button type="button" class="hotspot-pin" data-hotspot-btn="2" style="left: 34%; top: 45%;" aria-label="Details bekijken: Carriage &amp; Bekleding" aria-expanded="false">
+                <span class="hotspot-pulse" aria-hidden="true"></span>
+                <span class="hotspot-icon" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="hotspot-pin" data-hotspot-btn="3" style="left: 55%; top: 42%;" aria-label="Details bekijken: Schoudersteunen &amp; Straps" aria-expanded="false">
+                <span class="hotspot-pulse" aria-hidden="true"></span>
+                <span class="hotspot-icon" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="hotspot-pin" data-hotspot-btn="4" style="left: 47%; top: 60%;" aria-label="Details bekijken: Massief Frame &amp; Branding" aria-expanded="false">
+                <span class="hotspot-pulse" aria-hidden="true"></span>
+                <span class="hotspot-icon" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="hotspot-pin" data-hotspot-btn="5" style="left: 87%; top: 42%;" aria-label="Details bekijken: Risers &amp; Verensysteem" aria-expanded="false">
+                <span class="hotspot-pulse" aria-hidden="true"></span>
+                <span class="hotspot-icon" aria-hidden="true"></span>
+              </button>
             </div>
-            <div class="category-tile-foot">
-              <strong>Full Studio Branding</strong>
-              <span>Jouw logo &amp; kleur &rarr;</span>
+
+            <!-- Floating Frosted-Glass Detail Card -->
+            <div class="explorer-detail-dock">
+              <div class="explorer-detail-card" id="explorer-detail-card" aria-live="polite">
+                <div class="explorer-detail-head">
+                  <span class="explorer-detail-step" id="explorer-detail-step">01 / 05</span>
+                  <span class="explorer-detail-hint">Klik op een + punt om details te ontdekken</span>
+                </div>
+                <h3 class="explorer-detail-title" id="explorer-detail-title">Footbar</h3>
+                <p class="explorer-detail-desc" id="explorer-detail-desc">Ergonomische multi-positie footbar met snelsluiting en zachte matte bekleding in jouw studiokleur.</p>
+                <div class="explorer-detail-foot">
+                  <span class="explorer-detail-tag" id="explorer-detail-tag">5 standen &middot; Anti-slip matte finish</span>
+                  <a href="#configurator" class="explorer-detail-cta">Configureer deze Reformer &rarr;</a>
+                </div>
+              </div>
+
+              <div class="explorer-quick-tabs" role="tablist" aria-label="Reformer onderdelen">
+                <button type="button" class="explorer-tab is-active" data-hotspot-tab="1" role="tab" aria-selected="true">01 Footbar</button>
+                <button type="button" class="explorer-tab" data-hotspot-tab="2" role="tab" aria-selected="false">02 Carriage</button>
+                <button type="button" class="explorer-tab" data-hotspot-tab="3" role="tab" aria-selected="false">03 Schoudersteunen</button>
+                <button type="button" class="explorer-tab" data-hotspot-tab="4" role="tab" aria-selected="false">04 Frame &amp; Logo</button>
+                <button type="button" class="explorer-tab" data-hotspot-tab="5" role="tab" aria-selected="false">05 Risers &amp; Veren</button>
+              </div>
             </div>
-          </a>
+          </div>
         </div>
       </div>
     </section>
@@ -471,7 +602,7 @@
       </div>
     </section>
 
-    <!-- 4. #1 SIGNATURE USP: DEEP BORDEAUX FULL STUDIO BRANDING SHOWSTOPPER -->
+    <!-- 4. #1 SIGNATURE USP: FULL STUDIO BRANDING EDITORIAL SHOWCASE -->
     <section class="bordeaux-band" id="branding">
       <div class="container bordeaux-grid">
         <div class="bordeaux-copy">
@@ -503,7 +634,7 @@
             </div>
           </div>
 
-          <button type="button" class="btn btn-outline-light btn-lg" id="oem-drawer-btn">Bespreek jouw studio branding</button>
+          <button type="button" class="btn btn-primary btn-lg" id="oem-drawer-btn">Bespreek jouw studio branding</button>
         </div>
 
         <div class="bordeaux-media">
@@ -856,7 +987,7 @@
     </section>
 
     <!-- 8. MINIMAL EDITORIAL CLOSING CTA -->
-    <section class="closing-cta">
+    <section class="closing-cta reveal">
       <div class="container closing-inner">
         <div>
           <p class="eyebrow">START JOUW STUDIO</p>

@@ -2340,4 +2340,147 @@
     }
   })();
 
+
+  /* ---- FLOATING PILL HEADER SCROLL STATE ---- */
+  (function initFloatingHeader() {
+    const header = document.getElementById("site-header");
+    if (!header) return;
+    const syncHeader = () => {
+      header.classList.toggle("is-scrolled", window.scrollY > 28);
+    };
+    window.addEventListener("scroll", syncHeader, { passive: true });
+    syncHeader();
+  })();
+
+  /* ---- INTERACTIVE REFORMER + HOTSPOT EXPLORER ---- */
+  (function initReformerExplorer() {
+    const stage = document.getElementById("hotspot-stage");
+    const img = document.getElementById("explorer-reformer-img");
+    const stepEl = document.getElementById("explorer-detail-step");
+    const titleEl = document.getElementById("explorer-detail-title");
+    const descEl = document.getElementById("explorer-detail-desc");
+    const tagEl = document.getElementById("explorer-detail-tag");
+    if (!stage || !img || !titleEl || !descEl) return;
+
+    const HOTSPOTS = {
+      "1": {
+        step: "01 / 05",
+        title: "Footbar",
+        desc: "Ergonomische multi-positie footbar met snelsluiting en zachte matte bekleding in jouw studiokleur.",
+        tag: "5 standen · Anti-slip matte finish"
+      },
+      "2": {
+        step: "02 / 05",
+        title: "Carriage & Bekleding",
+        desc: "Fluisterstille commerciële carriage met 8 precisielagers en 20+ kleuropties vegan leer.",
+        tag: "8 precisielagers · 20+ studiokleuren"
+      },
+      "3": {
+        step: "03 / 05",
+        title: "Schoudersteunen & Straps",
+        desc: "Snel afneembare schoudersteunen en dubbele studio-loops, optioneel met jouw logo-label.",
+        tag: "Quick-release · Eigen logo-label mogelijk"
+      },
+      "4": {
+        step: "04 / 05",
+        title: "Massief Frame & Branding",
+        desc: "Massief hardhout (Walnut, Oak, Wit, Zwart of custom) met subtiele laser-gravure van jouw studio-logo.",
+        tag: "Commercieel hardhout · Custom laser-gravure"
+      },
+      "5": {
+        step: "05 / 05",
+        title: "Risers & Verensysteem",
+        desc: "RVS risers met stille katrollen en 5 gekalibreerde commerciële veren voor intensief dagelijks gebruik.",
+        tag: "RVS hardware · 5 gekalibreerde veren"
+      }
+    };
+
+    const pinBtns = Array.from(document.querySelectorAll("[data-hotspot-btn]"));
+    const tabBtns = Array.from(document.querySelectorAll("[data-hotspot-tab]"));
+    const finishBtns = Array.from(document.querySelectorAll("[data-explorer-finish]"));
+    let activeId = "1";
+
+    function renderHotspot(id) {
+      activeId = id;
+      pinBtns.forEach((btn) => {
+        const isOn = btn.dataset.hotspotBtn === id;
+        btn.classList.toggle("is-active", isOn);
+        btn.setAttribute("aria-expanded", String(isOn));
+      });
+      tabBtns.forEach((tab) => {
+        const isOn = tab.dataset.hotspotTab === id;
+        tab.classList.toggle("is-active", isOn);
+        tab.setAttribute("aria-selected", String(isOn));
+      });
+
+      if (id && HOTSPOTS[id]) {
+        const data = HOTSPOTS[id];
+        if (stepEl) stepEl.textContent = data.step;
+        titleEl.textContent = data.title;
+        descEl.textContent = data.desc;
+        if (tagEl) tagEl.textContent = data.tag;
+      } else {
+        if (stepEl) stepEl.textContent = "5 HOTSPOTS";
+        titleEl.textContent = "Ontdek elk detail";
+        descEl.textContent = "Klik op een + punt op de Reformer om de specificaties van de footbar, carriage, straps, het frame en de veren te bekijken.";
+        if (tagEl) tagEl.textContent = "Walnut · Oak · Black · White · Custom";
+      }
+    }
+
+    pinBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.hotspotBtn;
+        renderHotspot(activeId === id ? null : id);
+      });
+    });
+
+    tabBtns.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        renderHotspot(tab.dataset.hotspotTab);
+      });
+    });
+
+    finishBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextSrc = btn.dataset.explorerImg;
+        const label = btn.dataset.explorerLabel || "Walnut";
+        finishBtns.forEach((b) => b.classList.toggle("is-active", b === btn));
+        if (nextSrc && img.getAttribute("src") !== nextSrc) {
+          img.classList.add("is-swapping");
+          img.onload = () => img.classList.remove("is-swapping");
+          img.setAttribute("src", nextSrc);
+          img.setAttribute("alt", `SCULPT Classic Reformer in ${label} met interactieve hotspots`);
+          setTimeout(() => img.classList.remove("is-swapping"), 260);
+        }
+      });
+    });
+  })();
+
+  /* ---- SUBTLE SCROLL-REVEAL MOTION ---- */
+  (function initScrollReveal() {
+    const targets = document.querySelectorAll(".reveal");
+    if (!targets.length) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+      targets.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+
+    targets.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.96) {
+        el.classList.add("is-visible");
+      } else {
+        io.observe(el);
+      }
+    });
+  })();
+
 })();
