@@ -4674,3 +4674,54 @@ section[id] {
 .category-tile-foot .category-chevron {
   margin-left: auto;
 }
+
+/* === CUSTOM COLOR WHEEL + SLEEK LOGO MARK === */
+.swatch-dot-wheel {
+  background: conic-gradient(#DDD3C5 0deg, #8F9E84 90deg, #A3838A 180deg, #6E5648 270deg, #DDD3C5 360deg) !important;
+  border: 1px solid rgba(20, 20, 19, 0.16) !important;
+}
+
+.swatch-btn.swatch-btn-custom {
+  background: conic-gradient(#E5DDD2 0deg, #98A68D 90deg, #B2949B 180deg, #7C6456 270deg, #E5DDD2 360deg) !important;
+  border: 1px solid rgba(20, 20, 19, 0.18) !important;
+  color: #181716 !important;
+}
+
+.swatch-btn.swatch-btn-custom::after {
+  content: "+";
+  font-size: 12px;
+  font-weight: 700;
+  color: #141413;
+  background: rgba(255, 255, 255, 0.86);
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Keep .prop-logo-overlay completely transparent; style ONLY the inner .prop-logo-mark cleanly! */
+.prop-logo-overlay {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+.prop-logo-mark {
+  padding: 3px 9px !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  border: 1px solid rgba(20, 20, 19, 0.08) !important;
+  font-size: 8.5px !important;
+  letter-spacing: 0.16em !important;
+  font-weight: 600 !important;
+  color: rgba(24, 23, 22, 0.78) !important;
+}

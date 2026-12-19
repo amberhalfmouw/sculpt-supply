@@ -945,12 +945,11 @@
     if (!product) return [];
     if (product.id === "sculpt-classic-reformer") {
       return [
-        { label: "Natural Oak", hex: "#C9B396", img: "assets/reformer-pro.jpg", cfgModel: "classic", cfgFinish: "Natural Oak" },
         { label: "Walnut", hex: "#5C4033", img: "assets/reformer-walnut.jpg", cfgModel: "classic", cfgFinish: "Walnut" },
+        { label: "Natural Oak", hex: "#C9B396", img: "assets/reformer-pro.jpg", cfgModel: "classic", cfgFinish: "Natural Oak" },
         { label: "Pure White", hex: "#F2F2EF", img: "assets/reformer-white.jpg", cfgModel: "classic", cfgFinish: "Pure White" },
         { label: "Matte Black", hex: "#161616", img: "assets/reformer-black.jpg", cfgModel: "classic", cfgFinish: "Matte Black" },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-bordeaux.jpg", cfgModel: "classic", cfgFinish: "Bordeaux Custom" },
-        { label: "Eigen studio-kleur", hex: null, custom: true, img: "assets/reformer-bordeaux.jpg", cfgModel: "classic", cfgFinish: "Bordeaux Custom" }
+        { label: "Custom · Your Color", hex: null, custom: true, img: "assets/reformer-bordeaux.jpg", cfgModel: "classic", cfgFinish: "Custom · Your Color" }
       ];
     }
     if (product.id === "sculpt-aluminum-pro") {
@@ -958,8 +957,7 @@
         { label: "Brushed Aluminum", hex: "#B8BCC2", cfgModel: "aluminum", cfgFinish: "Natural Oak" },
         { label: "Matte Black", hex: "#161616", cfgModel: "aluminum", cfgFinish: "Matte Black" },
         { label: "Pure White", hex: "#F2F2EF", cfgModel: "aluminum", cfgFinish: "Pure White" },
-        { label: "Bordeaux Custom", hex: "#5B2029", cfgModel: "aluminum", cfgFinish: "Bordeaux Custom" },
-        { label: "Eigen studio-kleur", hex: null, custom: true, cfgModel: "aluminum", cfgFinish: "Bordeaux Custom" }
+        { label: "Custom · Your Color", hex: null, custom: true, cfgModel: "aluminum", cfgFinish: "Custom · Your Color" }
       ];
     }
     if (product.id === "sculpt-folding-reformer") {
@@ -967,17 +965,15 @@
         { label: "Natural Oak", hex: "#C9B396", cfgModel: "folding", cfgFinish: "Natural Oak" },
         { label: "Walnut", hex: "#5C4033", cfgModel: "folding", cfgFinish: "Walnut" },
         { label: "Pure White", hex: "#F2F2EF", cfgModel: "folding", cfgFinish: "Pure White" },
-        { label: "Bordeaux Custom", hex: "#5B2029", cfgModel: "folding", cfgFinish: "Bordeaux Custom" },
-        { label: "Eigen studio-kleur", hex: null, custom: true, cfgModel: "folding", cfgFinish: "Bordeaux Custom" }
+        { label: "Custom · Your Color", hex: null, custom: true, cfgModel: "folding", cfgFinish: "Custom · Your Color" }
       ];
     }
     if (product.id === "sculpt-tower-reformer") {
       return [
         { label: "Matte Black", hex: "#161616", img: "assets/reformer-noir.jpg", cfgModel: "tower", cfgFinish: "Matte Black" },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/reformer-tower-bordeaux.jpg", cfgModel: "tower", cfgFinish: "Bordeaux Custom" },
         { label: "Natural Oak", hex: "#C9B396", cfgModel: "tower", cfgFinish: "Natural Oak" },
         { label: "Walnut", hex: "#5C4033", cfgModel: "tower", cfgFinish: "Walnut" },
-        { label: "Eigen studio-kleur", hex: null, custom: true, img: "assets/reformer-tower-bordeaux.jpg", cfgModel: "tower", cfgFinish: "Bordeaux Custom" }
+        { label: "Custom · Your Color", hex: null, custom: true, img: "assets/reformer-tower-bordeaux.jpg", cfgModel: "tower", cfgFinish: "Custom · Your Color" }
       ];
     }
     if (product.id === "sculpt-combo-cadillac") {
@@ -985,15 +981,13 @@
         { label: "Walnut", hex: "#5C4033", cfgModel: "cadillac", cfgFinish: "Walnut" },
         { label: "Natural Oak", hex: "#C9B396", cfgModel: "cadillac", cfgFinish: "Natural Oak" },
         { label: "Matte Black", hex: "#161616", cfgModel: "cadillac", cfgFinish: "Matte Black" },
-        { label: "Bordeaux Custom", hex: "#5B2029", cfgModel: "cadillac", cfgFinish: "Bordeaux Custom" },
-        { label: "Eigen studio-kleur", hex: null, custom: true, cfgModel: "cadillac", cfgFinish: "Bordeaux Custom" }
+        { label: "Custom · Your Color", hex: null, custom: true, cfgModel: "cadillac", cfgFinish: "Custom · Your Color" }
       ];
     }
     if (product.category === "megaformers") {
       return [
         { label: "Matte Black", hex: "#181818", img: product.image, cfgModel: "megaformer", cfgFinish: "Matte Black" },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: "assets/megaformers/mega-bordeaux.jpg", cfgModel: "megaformer", cfgFinish: "Bordeaux Custom" },
-        { label: "Eigen studio-kleur", hex: null, custom: true, img: "assets/megaformers/mega-bordeaux.jpg", cfgModel: "megaformer", cfgFinish: "Bordeaux Custom" }
+        { label: "Custom · Your Color", hex: null, custom: true, img: "assets/megaformers/mega-bordeaux.jpg", cfgModel: "megaformer", cfgFinish: "Custom · Your Color" }
       ];
     }
     const apparatusSlugMap = {
@@ -1009,32 +1003,24 @@
         { label: "Natural Oak", hex: "#C9B396", img: `assets/apparatus-${slug}-oak.jpg` },
         { label: "Pure White", hex: "#F2F2EF", img: `assets/apparatus-${slug}-white.jpg` },
         { label: "Matte Black", hex: "#161616", img: `assets/apparatus-${slug}-black.jpg` },
-        { label: "Bordeaux Custom", hex: "#5B2029", img: `assets/apparatus-${slug}-bordeaux.jpg` },
-        { label: "Eigen studio-kleur", hex: null, custom: true, img: `assets/apparatus-${slug}-bordeaux.jpg` }
+        { label: "Custom · Your Color", hex: null, custom: true, img: `assets/apparatus-${slug}-bordeaux.jpg` }
       ];
     }
     if (product.category === "props") {
+      const base = (product.image || "").replace(/\.jpg$/i, "");
       if (product.id === "prop-cork-block") {
         return [
-          { label: "Natural Cork", hex: "#C49A6C" },
-          { label: "Diep Bordeaux", hex: "#5B2029" },
-          { label: "Matte Black", hex: "#181818" },
-          { label: "Eigen studio-kleur", hex: null, custom: true }
-        ];
-      }
-      if (PROP_BLACK_DEFAULTS.has(product.id)) {
-        return [
-          { label: "Matte Black", hex: "#181818" },
-          { label: "Diep Bordeaux", hex: "#5B2029" },
-          { label: "Stone Wit", hex: "#ECEAE5" },
-          { label: "Eigen studio-kleur", hex: null, custom: true }
+          { label: "Natural Cork", hex: "#C8A47B", img: `${base}-beige.jpg` },
+          { label: "Espresso", hex: "#5C4336", img: `${base}-espresso.jpg` },
+          { label: "Matte Black", hex: "#181818", img: `${base}-black.jpg` },
+          { label: "Custom · Your Color", hex: null, custom: true, img: `${base}-custom.jpg` }
         ];
       }
       return [
-        { label: "Diep Bordeaux", hex: "#5B2029" },
-        { label: "Matte Black", hex: "#181818" },
-        { label: "Stone Wit", hex: "#ECEAE5" },
-        { label: "Eigen studio-kleur", hex: null, custom: true }
+        { label: "Milky Beige", hex: "#DDD3C5", img: `${base}-beige.jpg` },
+        { label: "Espresso", hex: "#5C4336", img: `${base}-espresso.jpg` },
+        { label: "Matte Black", hex: "#181818", img: `${base}-black.jpg` },
+        { label: "Custom · Your Color", hex: null, custom: true, img: `${base}-custom.jpg` }
       ];
     }
     return [];
@@ -1045,15 +1031,15 @@
       if (finish === "Walnut") return "assets/reformer-walnut.jpg";
       if (finish === "Pure White") return "assets/reformer-white.jpg";
       if (finish === "Matte Black") return "assets/reformer-black.jpg";
-      if (finish === "Bordeaux Custom") return "assets/reformer-bordeaux.jpg";
+      if (finish === "Custom · Your Color") return "assets/reformer-bordeaux.jpg";
       return "assets/reformer-pro.jpg";
     }
     if (modelKey === "tower") {
-      if (finish === "Bordeaux Custom") return "assets/reformer-tower-bordeaux.jpg";
+      if (finish === "Custom · Your Color") return "assets/reformer-tower-bordeaux.jpg";
       return "assets/reformer-noir.jpg";
     }
     if (modelKey === "megaformer") {
-      if (finish === "Bordeaux Custom") return "assets/megaformers/mega-bordeaux.jpg";
+      if (finish === "Custom · Your Color") return "assets/megaformers/mega-bordeaux.jpg";
       return (CONFIG_MODELS.megaformer && CONFIG_MODELS.megaformer.image) || "assets/megaformers/mega-s3.jpg";
     }
     const m = CONFIG_MODELS[modelKey] || CONFIG_MODELS.classic;
