@@ -4725,3 +4725,14 @@ section[id] {
   font-weight: 600 !important;
   color: rgba(24, 23, 22, 0.78) !important;
 }
+
+/* Chic minimalist soft rose-pink brand heart */
+.brand-heart {
+  display: inline-block;
+  flex-shrink: 0;
+  transform: translateY(-0.5px);
+  transition: transform 0.22s ease;
+}
+.brand-wordmark:hover .brand-heart {
+  transform: translateY(-0.5px) scale(1.14);
+}
