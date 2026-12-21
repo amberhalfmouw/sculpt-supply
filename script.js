@@ -2175,8 +2175,11 @@
     showToast("Offertelijst geleegd.");
   });
 
+  const SCULPT_FORM_ENDPOINT = "https://api.web3forms.com/submit";
+  const SCULPT_FORM_KEY = "fb3661d8-7d07-4a8b-849a-5df00ab9de7c";
+
   // Quote Form
-  quoteForm.addEventListener("submit", (e) => {
+  quoteForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     const studio = document.getElementById("f-studio").value.trim();
     const name = document.getElementById("f-name").value.trim();
@@ -2192,13 +2195,54 @@
     }
 
     formError.hidden = true;
+    const submitBtn = quoteForm.querySelector('button[type="submit"]');
+    const origBtnText = submitBtn ? submitBtn.textContent : "";
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Aanvraag versturen...";
+    }
+
     const ref = `SC-2026-${Math.floor(1000 + Math.random() * 9000)}`;
     state.lastConfirmationText = buildPlainSummary({ ref, studio, name, email, phone, timeline, notes });
-    confirmRefNum.textContent = ref;
-    confirmSummaryText.textContent = state.lastConfirmationText;
 
-    formWrap.hidden = true;
-    confirmationBox.hidden = false;
+    try {
+      const resp = await fetch(SCULPT_FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: SCULPT_FORM_KEY,
+          from_name: "SCULPT SUPPLY Offerte-aanvraag",
+          subject: `SCULPT SUPPLY Offerte · ${studio} (${ref})`,
+          replyto: email,
+          botcheck: "",
+          Referentie: ref,
+          Studio: studio,
+          Contactpersoon: name,
+          "E-mail": email,
+          Telefoon: phone,
+          "Geplande opening": timeline,
+          "Wensen / opmerkingen": notes || "-",
+          Offerteoverzicht: state.lastConfirmationText,
+        }),
+      });
+      const resData = await resp.json().catch(() => ({}));
+      if (!resp.ok || !resData.success) {
+        throw new Error(resData.message || "Versturen mislukt");
+      }
+      confirmRefNum.textContent = ref;
+      confirmSummaryText.textContent = state.lastConfirmationText;
+      formWrap.hidden = true;
+      confirmationBox.hidden = false;
+      showToast("Offerte-aanvraag verzonden!");
+    } catch (err) {
+      formError.textContent = "Het versturen lukte even niet. Probeer het opnieuw of kopieer het overzicht hierboven.";
+      formError.hidden = false;
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = origBtnText;
+      }
+    }
   });
 
   confirmCopyBtn.addEventListener("click", () => {
@@ -2272,7 +2316,7 @@
     if (!cForm || !cSuccess) return;
     let lastContactSummary = "";
 
-    cForm.addEventListener("submit", (e) => {
+    cForm.addEventListener("submit", async (e) => {
       e.preventDefault();
       const name = (document.getElementById("c-name")?.value || "").trim();
       const studio = (document.getElementById("c-studio")?.value || "").trim();
@@ -2290,6 +2334,13 @@
       }
       if (cErr) cErr.hidden = true;
 
+      const submitBtn = cForm.querySelector('button[type="submit"]');
+      const origBtnText = submitBtn ? submitBtn.textContent : "";
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Versturen...";
+      }
+
       lastContactSummary = [
         `Onderwerp: ${topic}`,
         `Naam: ${name}`,
@@ -2300,11 +2351,42 @@
         message
       ].filter(Boolean).join("\n");
 
-      const mailtoHref = `mailto:info@sculpt-supply.com?subject=${encodeURIComponent("SCULPT SUPPLY · " + topic)}&body=${encodeURIComponent(lastContactSummary)}`;
-      if (cMailto) cMailto.setAttribute("href", mailtoHref);
-
-      cForm.hidden = true;
-      cSuccess.hidden = false;
+      try {
+        const resp = await fetch(SCULPT_FORM_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: SCULPT_FORM_KEY,
+            from_name: "SCULPT SUPPLY Contactformulier",
+            subject: `SCULPT SUPPLY · ${topic} (${studio || name})`,
+            replyto: email,
+            botcheck: "",
+            Onderwerp: topic,
+            Naam: name,
+            "Studio / Bedrijf": studio || "-",
+            "E-mail": email,
+            Telefoon: phone || "-",
+            Bericht: message,
+          }),
+        });
+        const resData = await resp.json().catch(() => ({}));
+        if (!resp.ok || !resData.success) {
+          throw new Error(resData.message || "Versturen mislukt");
+        }
+        cForm.hidden = true;
+        cSuccess.hidden = false;
+        showToast("Bericht verzonden!");
+      } catch (err) {
+        if (cErr) {
+          cErr.textContent = "Het versturen lukte even niet. Probeer het nog een keer.";
+          cErr.hidden = false;
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = origBtnText;
+        }
+      }
     });
 
     if (cCopy) {
