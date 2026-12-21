@@ -2206,25 +2206,21 @@
     state.lastConfirmationText = buildPlainSummary({ ref, studio, name, email, phone, timeline, notes });
 
     try {
-      const resp = await fetch(SCULPT_FORM_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          access_key: SCULPT_FORM_KEY,
-          from_name: "SCULPT SUPPLY Offerte-aanvraag",
-          subject: `SCULPT SUPPLY Offerte · ${studio} (${ref})`,
-          replyto: email,
-          botcheck: "",
-          Referentie: ref,
-          Studio: studio,
-          Contactpersoon: name,
-          "E-mail": email,
-          Telefoon: phone,
-          "Geplande opening": timeline,
-          "Wensen / opmerkingen": notes || "-",
-          Offerteoverzicht: state.lastConfirmationText,
-        }),
-      });
+      const fd = new FormData();
+      fd.append("access_key", SCULPT_FORM_KEY);
+      fd.append("from_name", "SCULPT SUPPLY Offerte-aanvraag");
+      fd.append("subject", `SCULPT SUPPLY Offerte · ${studio} (${ref})`);
+      fd.append("replyto", email);
+      fd.append("botcheck", "");
+      fd.append("Referentie", ref);
+      fd.append("Studio", studio);
+      fd.append("Contactpersoon", name);
+      fd.append("E-mail", email);
+      fd.append("Telefoon", phone);
+      fd.append("Geplande opening", timeline);
+      fd.append("Wensen / opmerkingen", notes || "-");
+      fd.append("Offerteoverzicht", state.lastConfirmationText);
+      const resp = await fetch(SCULPT_FORM_ENDPOINT, { method: "POST", body: fd });
       const resData = await resp.json().catch(() => ({}));
       if (!resp.ok || !resData.success) {
         throw new Error(resData.message || "Versturen mislukt");
@@ -2352,23 +2348,19 @@
       ].filter(Boolean).join("\n");
 
       try {
-        const resp = await fetch(SCULPT_FORM_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({
-            access_key: SCULPT_FORM_KEY,
-            from_name: "SCULPT SUPPLY Contactformulier",
-            subject: `SCULPT SUPPLY · ${topic} (${studio || name})`,
-            replyto: email,
-            botcheck: "",
-            Onderwerp: topic,
-            Naam: name,
-            "Studio / Bedrijf": studio || "-",
-            "E-mail": email,
-            Telefoon: phone || "-",
-            Bericht: message,
-          }),
-        });
+        const fd = new FormData();
+        fd.append("access_key", SCULPT_FORM_KEY);
+        fd.append("from_name", "SCULPT SUPPLY Contactformulier");
+        fd.append("subject", `SCULPT SUPPLY · ${topic} (${studio || name})`);
+        fd.append("replyto", email);
+        fd.append("botcheck", "");
+        fd.append("Onderwerp", topic);
+        fd.append("Naam", name);
+        fd.append("Studio / Bedrijf", studio || "-");
+        fd.append("E-mail", email);
+        fd.append("Telefoon", phone || "-");
+        fd.append("Bericht", message);
+        const resp = await fetch(SCULPT_FORM_ENDPOINT, { method: "POST", body: fd });
         const resData = await resp.json().catch(() => ({}));
         if (!resp.ok || !resData.success) {
           throw new Error(resData.message || "Versturen mislukt");
